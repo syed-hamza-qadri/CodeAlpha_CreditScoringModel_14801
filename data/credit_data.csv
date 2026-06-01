@@ -1,0 +1,1001 @@
+Age,Income,LoanAmount,LoanDuration,CreditHistory,Employment,ExistingDebts,SavingsBalance,CheckingBalance,NumPreviousLoans,MissedPayments,PropertyOwned,MaritalStatus,Purpose,Risk
+56,49674,7154,69,Good,Self-Employed,3,39451,5534,2,7,No,Married,Business,0
+69,50854,22804,24,Good,Employed,0,34275,3306,2,5,No,Married,Car,0
+46,61271,42688,53,Good,Employed,3,49103,2902,3,0,No,Divorced,Personal,1
+32,88688,21581,50,Good,Employed,0,28647,3718,0,6,No,Married,Car,0
+60,53518,31087,60,Bad,Employed,0,34831,21,4,2,No,Married,Education,0
+25,25267,33981,60,Good,Employed,4,34768,1500,3,5,Yes,Single,Education,0
+38,105825,4762,23,Good,Unemployed,1,30962,9034,1,7,No,Married,Education,0
+56,16062,47167,68,Good,Employed,1,48334,9952,1,6,No,Married,Business,0
+36,65448,10768,52,Good,Unemployed,2,29583,3641,1,9,Yes,Divorced,Personal,0
+40,110462,44408,62,No History,Employed,4,1294,5212,3,5,Yes,Single,Car,0
+28,21229,40499,50,Good,Self-Employed,4,15096,191,4,8,Yes,Single,Car,0
+28,71793,39559,38,Good,Self-Employed,1,36833,8587,2,8,No,Single,Education,0
+41,62915,49590,22,Good,Self-Employed,4,46858,7174,0,0,No,Married,Personal,0
+53,19632,9783,9,Bad,Employed,1,27328,5114,2,0,No,Divorced,Personal,0
+57,119592,47389,25,Bad,Employed,4,24398,4662,4,0,Yes,Single,Home,0
+41,18596,30781,52,Good,Employed,0,17706,4326,2,7,No,Married,Personal,0
+20,21168,31811,20,Bad,Unemployed,1,22340,9065,3,9,Yes,Married,Personal,0
+39,22561,49787,52,Bad,Self-Employed,1,18825,4335,1,6,Yes,Married,Car,0
+19,88794,36488,14,No History,Employed,3,17482,8281,4,2,No,Single,Personal,0
+41,97152,9905,21,Bad,Employed,4,9318,8648,4,1,Yes,Married,Personal,0
+61,41734,10127,66,Good,Employed,4,41256,9196,2,3,Yes,Single,Car,0
+47,21371,23431,15,Good,Self-Employed,1,44009,5494,3,2,Yes,Married,Personal,0
+55,41069,7368,55,Good,Employed,0,43185,8536,2,6,No,Single,Car,0
+19,94905,28424,8,Good,Self-Employed,0,15574,2711,2,9,No,Married,Home,0
+38,27910,47824,56,No History,Unemployed,0,48070,7595,4,7,No,Married,Business,0
+50,88479,46004,24,Good,Employed,4,14650,6273,2,5,No,Single,Car,0
+29,92735,19333,47,Good,Employed,3,46118,6284,1,2,Yes,Single,Car,0
+39,96264,24116,40,Bad,Employed,1,28930,9308,2,5,No,Married,Personal,0
+61,38275,48219,51,Good,Employed,2,20171,8817,1,1,No,Married,Car,0
+42,87274,44201,31,Good,Employed,3,34864,3994,4,6,Yes,Married,Education,0
+66,96449,16525,69,Good,Employed,2,11801,1678,3,9,Yes,Single,Education,0
+44,115776,24398,42,Good,Unemployed,3,22372,8414,1,6,Yes,Single,Home,0
+59,75004,33857,54,Bad,Employed,0,16559,743,3,3,No,Married,Car,0
+45,77981,11361,26,Good,Employed,4,32334,462,3,7,Yes,Single,Personal,0
+33,99659,17369,69,Good,Unemployed,2,39937,1568,1,3,No,Divorced,Personal,0
+32,69553,4041,10,Good,Self-Employed,3,13288,1736,4,6,Yes,Single,Business,0
+64,63447,1105,9,Good,Employed,4,22398,7903,0,3,Yes,Married,Home,0
+68,49529,10078,44,Bad,Employed,2,10694,7002,3,4,No,Single,Personal,0
+61,90703,26003,40,Good,Employed,1,12191,8856,3,6,No,Single,Business,0
+69,91090,7090,6,Good,Self-Employed,3,18051,1356,4,9,Yes,Married,Personal,0
+20,32260,39850,29,No History,Self-Employed,1,10737,1014,4,2,Yes,Married,Business,0
+54,18812,2925,62,Bad,Self-Employed,0,25251,1054,2,9,Yes,Single,Education,0
+68,43024,19440,46,Good,Employed,1,5147,1764,4,4,Yes,Single,Education,0
+24,73656,40685,59,Good,Self-Employed,1,19643,6009,3,2,Yes,Single,Personal,1
+38,42285,27015,51,Bad,Employed,3,38967,4458,1,4,No,Married,Home,0
+26,107436,34320,65,Bad,Employed,0,33314,9604,0,2,No,Married,Car,0
+56,16605,26291,65,Good,Employed,1,37999,667,2,9,No,Single,Home,0
+35,86158,37679,62,No History,Employed,4,40733,3370,1,6,Yes,Married,Home,0
+21,87303,27289,36,Good,Employed,2,18467,5976,0,0,Yes,Married,Car,1
+42,42139,4389,29,Good,Self-Employed,1,34808,1394,0,8,Yes,Divorced,Education,0
+31,92149,26683,41,Good,Unemployed,0,1752,8290,0,8,No,Divorced,Education,0
+67,71138,14629,35,Good,Employed,1,1849,4070,1,4,No,Single,Car,0
+26,91125,25826,29,Bad,Employed,2,2642,6982,2,8,Yes,Single,Business,0
+43,28918,36198,35,Good,Employed,0,1600,8613,2,9,No,Single,Home,0
+19,100655,27630,12,Good,Employed,3,46719,5599,0,5,No,Married,Personal,0
+37,42446,34226,40,No History,Employed,0,20786,3650,1,4,Yes,Divorced,Education,0
+45,28046,47163,60,Good,Unemployed,3,44565,9324,0,2,Yes,Married,Personal,0
+64,39818,33975,19,Good,Employed,0,20183,9894,4,7,No,Single,Car,0
+24,115894,1899,15,Good,Employed,2,49770,3620,2,3,No,Married,Personal,0
+61,19324,12653,21,Good,Employed,2,1132,3190,3,9,Yes,Single,Personal,0
+25,91323,28961,59,Good,Unemployed,0,38259,8789,0,2,Yes,Single,Home,1
+64,24111,17405,49,Bad,Self-Employed,1,31076,391,4,5,No,Married,Car,0
+52,53110,9601,50,Good,Unemployed,2,38563,1075,2,7,Yes,Single,Personal,0
+31,31389,34662,61,Good,Self-Employed,3,26691,2650,1,8,No,Single,Education,0
+34,56427,34282,62,Bad,Employed,3,43299,2384,2,5,No,Married,Car,0
+53,94579,22288,26,Bad,Employed,4,10931,809,1,4,Yes,Single,Education,0
+67,43746,30545,55,Good,Self-Employed,3,7633,8047,1,1,Yes,Single,Business,0
+57,102886,37877,38,Good,Employed,4,37777,5501,0,1,No,Single,Personal,0
+21,15117,47026,12,Good,Employed,0,34881,6895,0,8,Yes,Divorced,Car,0
+19,99471,16313,20,Good,Employed,0,1044,1159,2,1,Yes,Married,Education,1
+23,28234,16349,37,Good,Employed,0,46691,7574,4,1,No,Single,Personal,1
+59,118864,8179,25,Good,Employed,1,35199,1531,2,2,Yes,Married,Home,1
+21,68441,11326,20,No History,Employed,1,24363,5481,3,2,No,Single,Education,0
+46,15846,45555,53,Good,Self-Employed,4,46694,7548,1,3,Yes,Married,Education,0
+35,25954,2560,26,Bad,Employed,3,1582,4976,1,6,No,Married,Business,0
+43,94239,14612,47,Good,Employed,3,14374,5695,0,8,Yes,Divorced,Home,0
+61,61514,18650,31,Bad,Employed,0,1308,8445,4,1,No,Married,Business,1
+51,103236,27745,19,Bad,Employed,2,21301,3548,0,3,No,Divorced,Home,0
+27,112579,32890,62,Bad,Employed,1,8793,6163,3,8,Yes,Divorced,Education,0
+53,21469,21022,42,Good,Employed,1,1620,6671,2,1,No,Divorced,Business,0
+31,45105,5780,63,Good,Employed,0,29883,5264,2,9,Yes,Married,Personal,0
+48,57101,19311,26,Good,Employed,1,37534,1231,4,0,No,Single,Home,1
+65,79323,29380,8,Bad,Employed,0,37960,2423,0,9,No,Single,Education,0
+32,106922,45662,42,Good,Employed,4,39390,8071,0,7,No,Single,Car,0
+25,73067,3356,54,Good,Employed,3,6093,4261,3,8,Yes,Single,Home,0
+31,64376,5790,24,Good,Employed,2,49252,9765,2,6,No,Married,Home,0
+40,60587,27911,17,Good,Employed,3,22259,2908,0,7,Yes,Married,Personal,0
+57,51976,25363,66,Good,Self-Employed,3,20655,4712,4,3,No,Divorced,Home,0
+38,119587,21049,46,Good,Employed,4,33005,6755,2,3,No,Single,Home,0
+33,82584,11181,38,No History,Employed,1,31629,9817,3,1,Yes,Single,Personal,1
+62,119537,40825,55,Bad,Employed,2,23610,3883,4,7,Yes,Married,Personal,0
+35,93477,17082,38,No History,Self-Employed,1,21602,3515,1,1,No,Single,Business,0
+64,57533,1661,29,Good,Unemployed,3,20409,3403,3,8,No,Single,Education,0
+41,16828,38412,66,No History,Self-Employed,0,11110,4598,4,3,Yes,Divorced,Education,0
+43,16917,49479,66,Bad,Self-Employed,3,6073,5008,0,0,Yes,Married,Business,0
+42,35618,3920,33,Bad,Employed,1,35310,6222,1,3,No,Married,Education,0
+62,47254,26658,63,Bad,Self-Employed,3,15282,4009,3,2,Yes,Married,Home,0
+58,62362,49770,48,Good,Employed,0,10195,2735,0,5,Yes,Married,Business,0
+46,35128,15025,46,Bad,Employed,4,1537,4491,1,6,Yes,Married,Business,0
+32,74383,9946,44,Good,Employed,1,17138,8593,2,7,Yes,Married,Education,0
+62,80545,29706,54,Good,Employed,3,44328,974,0,1,No,Single,Car,0
+18,97180,46500,22,Good,Unemployed,1,46202,223,4,5,No,Married,Education,0
+42,102958,40004,70,No History,Employed,4,40164,4613,3,5,No,Single,Car,0
+24,24865,17309,10,No History,Self-Employed,3,24207,6777,1,9,Yes,Single,Business,0
+26,17219,47286,7,No History,Employed,3,20619,8427,0,4,No,Divorced,Car,0
+41,54809,34120,27,Bad,Employed,1,49692,4211,2,9,No,Married,Home,0
+18,20287,31027,62,Good,Employed,1,24845,225,3,9,Yes,Married,Personal,0
+61,49387,8005,71,Good,Employed,0,24310,8183,3,6,No,Married,Car,0
+25,23512,47804,21,Good,Self-Employed,4,37899,4277,0,2,No,Divorced,Personal,0
+41,16342,1956,56,Good,Employed,0,30562,1341,2,3,No,Divorced,Home,0
+28,78076,35839,44,Good,Employed,3,28036,4036,1,9,No,Married,Personal,0
+68,34216,9595,45,Good,Self-Employed,1,8697,8401,0,8,No,Single,Home,0
+34,108070,48908,43,Good,Employed,3,17513,3727,1,3,Yes,Single,Personal,0
+25,94767,13803,65,No History,Unemployed,3,43039,3928,3,2,No,Married,Personal,0
+52,112829,26963,64,Good,Employed,2,3145,2803,1,1,Yes,Single,Education,1
+52,41614,37221,15,No History,Employed,2,27818,9301,2,4,No,Married,Car,0
+50,51258,40443,69,Bad,Employed,3,30544,6558,4,3,No,Married,Personal,0
+22,108789,34723,68,Good,Employed,1,13100,393,2,7,No,Divorced,Business,0
+59,57078,40063,54,Good,Employed,3,20104,6839,1,6,No,Married,Education,0
+56,98524,49689,69,Good,Self-Employed,2,4067,9035,0,5,No,Married,Car,0
+58,111573,16282,37,Good,Unemployed,1,36963,9716,3,1,Yes,Single,Education,1
+45,27219,5703,12,Bad,Self-Employed,3,30728,8795,4,2,No,Single,Car,0
+24,15235,7563,26,Good,Employed,4,32317,581,0,9,No,Single,Home,0
+26,57929,26849,25,Good,Employed,4,31416,132,0,8,No,Married,Personal,0
+25,82444,32860,31,Good,Employed,3,42012,2838,2,8,No,Single,Business,0
+29,23567,32585,20,No History,Employed,1,40049,3385,1,4,Yes,Married,Education,0
+51,116834,23015,19,Bad,Self-Employed,3,2509,3770,2,2,Yes,Married,Education,0
+50,85792,13003,32,Bad,Employed,3,21400,2268,1,1,No,Single,Education,0
+65,80441,44585,45,Good,Employed,2,48270,975,2,7,No,Single,Education,0
+40,99555,27958,63,Bad,Employed,4,6533,7605,0,5,Yes,Married,Personal,0
+41,88698,27017,33,Bad,Unemployed,2,49833,7213,3,9,No,Married,Car,0
+54,20415,12171,31,Bad,Employed,2,14670,9735,1,6,No,Married,Personal,0
+52,51159,46350,68,No History,Employed,3,3932,2835,4,0,Yes,Married,Home,0
+61,58925,13201,71,Good,Employed,2,47363,2738,4,0,No,Married,Personal,1
+57,20951,30426,30,No History,Employed,4,45809,9549,0,9,No,Married,Personal,0
+39,102388,18778,8,No History,Employed,2,38328,4134,2,1,No,Married,Home,0
+44,23007,46241,49,Good,Employed,4,36784,9508,2,9,No,Divorced,Personal,0
+52,56832,43229,47,Good,Self-Employed,2,23723,6833,0,2,No,Single,Car,0
+18,73596,22116,11,No History,Employed,4,719,8353,4,0,Yes,Married,Business,0
+52,45523,49364,44,Good,Self-Employed,2,74,1909,4,4,Yes,Single,Home,0
+54,103861,34297,57,Good,Unemployed,2,26498,9319,2,2,Yes,Single,Education,0
+64,101740,20342,28,No History,Self-Employed,1,31345,9850,1,0,No,Single,Car,0
+31,30524,28490,55,Good,Employed,4,20541,1963,3,7,Yes,Married,Business,0
+20,34282,20975,48,Good,Employed,4,45929,5153,1,5,Yes,Single,Car,0
+18,38930,27723,24,Good,Self-Employed,4,34917,966,4,8,Yes,Single,Car,0
+22,15077,24279,56,Good,Self-Employed,0,26028,889,1,2,Yes,Divorced,Education,0
+43,35611,13765,16,Good,Employed,2,29545,3061,3,8,No,Married,Business,0
+31,31984,47678,17,Good,Self-Employed,4,14033,6461,1,8,Yes,Married,Car,0
+56,29060,12561,13,Bad,Employed,0,31673,6166,1,0,No,Married,Education,0
+44,97985,42899,29,Good,Employed,1,30974,6967,1,2,No,Divorced,Home,1
+26,99056,1525,46,Bad,Employed,4,23097,9858,1,5,Yes,Married,Education,0
+32,58303,23861,41,Bad,Employed,4,36975,8101,0,7,No,Single,Personal,0
+32,74207,34142,60,Good,Employed,0,27608,7379,4,3,No,Divorced,Education,1
+43,90046,27916,14,Bad,Self-Employed,2,23525,9633,3,4,Yes,Married,Education,0
+59,44287,45965,52,Good,Employed,1,15043,7280,4,8,Yes,Married,Education,0
+30,108709,5648,20,Good,Employed,4,41846,1067,0,5,Yes,Married,Car,0
+68,54711,36133,53,Good,Employed,2,11725,4223,0,6,Yes,Married,Business,0
+49,26954,31523,47,No History,Employed,1,36704,9018,0,6,Yes,Divorced,Education,0
+56,88340,30052,65,Good,Employed,3,42075,4607,0,3,No,Single,Education,0
+66,87101,35414,17,Good,Self-Employed,3,37383,3985,1,3,No,Divorced,Personal,0
+69,86520,33781,7,Bad,Self-Employed,1,29483,3179,4,3,No,Divorced,Personal,0
+49,102062,5599,12,Good,Self-Employed,0,7265,4538,2,4,Yes,Married,Home,0
+21,117974,36046,8,Good,Self-Employed,1,22763,2362,3,4,Yes,Married,Home,0
+47,33574,48064,8,Good,Employed,1,10116,2224,0,7,No,Single,Personal,0
+54,24184,36923,32,Bad,Employed,0,15733,6371,4,8,Yes,Single,Business,0
+40,34096,42089,45,Bad,Employed,0,46660,1726,0,1,Yes,Single,Home,0
+56,82728,4814,38,Good,Employed,2,25502,5791,0,6,No,Married,Business,0
+62,49016,46893,6,Good,Unemployed,2,37420,8073,0,0,Yes,Married,Personal,0
+32,26246,36984,13,Good,Employed,0,43241,8458,0,0,No,Single,Home,1
+60,60558,27616,37,Bad,Employed,3,9247,7013,0,3,Yes,Single,Education,0
+46,33381,3113,53,Good,Unemployed,3,23840,837,3,9,No,Divorced,Personal,0
+53,51455,44006,9,Good,Unemployed,1,21058,4584,4,6,No,Single,Home,0
+30,107263,14760,24,Good,Self-Employed,4,49693,686,0,1,No,Divorced,Business,0
+49,19018,22927,37,Good,Employed,1,34929,356,0,1,Yes,Single,Business,1
+24,26302,21939,14,Good,Employed,1,18635,9063,0,0,No,Married,Home,1
+68,82506,33419,17,Good,Employed,4,25628,4647,0,9,No,Single,Business,0
+39,56157,13588,16,Good,Employed,0,31362,4418,1,1,No,Married,Home,1
+45,69917,37142,51,Bad,Employed,3,20953,6642,1,6,No,Married,Home,0
+19,107738,40198,21,Good,Employed,1,19128,3391,2,8,No,Single,Business,0
+59,111646,45738,6,No History,Unemployed,4,47356,4357,0,5,Yes,Married,Car,0
+62,98122,34397,68,Good,Employed,2,12061,4879,2,9,No,Married,Education,0
+23,39519,17653,26,Bad,Self-Employed,1,6041,5319,3,1,No,Married,Personal,0
+45,111809,11831,35,Bad,Self-Employed,3,12673,2739,2,9,Yes,Married,Education,0
+45,102487,6724,18,Good,Employed,0,21059,9510,4,9,Yes,Single,Personal,0
+61,71819,12083,39,Good,Self-Employed,1,34328,9727,1,8,No,Married,Personal,0
+61,95910,46917,9,Bad,Employed,1,44722,4784,1,6,No,Divorced,Education,0
+37,86324,20816,33,Good,Employed,4,17548,9964,0,0,Yes,Divorced,Home,1
+47,20408,43240,64,No History,Self-Employed,2,15078,877,0,8,Yes,Divorced,Business,0
+28,74379,7276,32,Good,Employed,2,5419,2870,3,1,Yes,Single,Car,1
+45,40053,49403,30,No History,Unemployed,0,35490,292,3,3,No,Married,Car,0
+42,24446,39663,8,Good,Employed,3,10550,9843,4,8,Yes,Married,Car,0
+56,15922,14994,30,Bad,Employed,0,49622,8728,0,3,No,Single,Education,0
+50,113723,24499,25,Bad,Employed,1,30337,2686,0,2,Yes,Married,Education,0
+18,66356,24040,39,Bad,Employed,1,1468,233,3,0,No,Married,Home,1
+44,25789,44320,31,Good,Employed,2,24309,2374,3,6,No,Single,Car,0
+69,112720,17959,10,Bad,Self-Employed,3,808,2272,3,5,Yes,Single,Home,0
+30,81656,7099,66,Good,Self-Employed,4,24747,966,1,9,Yes,Married,Car,0
+58,59028,43267,14,Bad,Self-Employed,3,6719,889,2,3,No,Single,Education,0
+20,79484,20576,55,Good,Employed,1,16363,3863,2,5,Yes,Single,Business,0
+56,47154,36946,11,No History,Self-Employed,4,28718,6154,0,5,Yes,Married,Business,0
+23,97870,7116,65,Good,Self-Employed,3,28801,3400,1,3,No,Single,Business,0
+25,17336,16563,49,Bad,Self-Employed,3,43359,8226,3,5,No,Divorced,Business,0
+44,118677,27788,16,No History,Employed,4,37841,4542,0,9,No,Married,Personal,0
+26,82779,27928,71,Bad,Self-Employed,1,8012,3523,1,7,Yes,Married,Car,0
+54,34029,37336,52,Good,Self-Employed,3,18029,1763,4,2,Yes,Divorced,Business,0
+50,74201,10847,8,Good,Employed,4,46660,3291,1,3,Yes,Married,Personal,0
+68,47265,27155,35,No History,Self-Employed,1,41017,2488,0,9,No,Single,Personal,0
+59,117916,15135,26,Good,Employed,4,47915,1558,2,0,No,Married,Personal,0
+61,58872,18774,33,Good,Employed,4,767,4690,3,3,No,Married,Home,0
+41,61197,2742,67,Bad,Employed,3,3895,6121,4,9,Yes,Single,Home,0
+32,70180,19309,38,Bad,Employed,1,42968,2276,1,9,No,Married,Personal,0
+49,38710,1619,40,Good,Employed,3,40097,4439,0,8,Yes,Married,Business,0
+49,44486,18658,57,Bad,Self-Employed,0,15332,1103,0,7,Yes,Married,Car,0
+41,86907,35707,39,Bad,Employed,0,14621,7520,3,3,No,Divorced,Education,0
+58,86895,21337,46,Good,Self-Employed,1,11334,9611,0,6,Yes,Married,Home,0
+69,79435,17001,56,No History,Unemployed,4,18174,5409,0,9,No,Married,Business,0
+66,55631,1968,52,Good,Employed,3,33653,9670,3,2,No,Divorced,Business,0
+66,116532,48614,63,Good,Unemployed,3,40502,7869,4,8,No,Single,Education,0
+69,35103,26892,62,Good,Unemployed,1,36674,2956,2,9,No,Single,Education,0
+29,79772,26619,28,Good,Self-Employed,1,37260,7710,2,3,No,Married,Business,0
+56,29382,1281,53,No History,Self-Employed,0,42498,6017,1,1,No,Married,Education,0
+19,99291,28420,27,Good,Unemployed,2,2073,9574,4,9,Yes,Single,Business,0
+20,116195,16360,22,Good,Self-Employed,1,49464,3384,1,4,No,Single,Education,0
+66,18756,40030,16,Good,Employed,2,6269,9761,2,1,No,Single,Education,0
+54,35609,2058,20,Good,Self-Employed,1,17194,28,3,9,No,Married,Business,0
+66,31478,21677,40,Good,Self-Employed,4,26811,8897,0,5,No,Married,Personal,0
+34,115978,11724,38,Good,Employed,4,6841,9212,2,9,Yes,Divorced,Business,0
+66,54666,29404,21,Good,Employed,0,43723,9638,4,0,Yes,Married,Car,1
+19,90683,38946,39,No History,Self-Employed,0,34800,7756,2,5,Yes,Married,Education,0
+19,114097,40748,71,Good,Employed,2,9699,6948,4,3,No,Married,Home,0
+45,115420,30856,45,Good,Unemployed,1,45505,5755,4,2,No,Single,Education,0
+40,86315,10200,33,Good,Employed,3,10762,3602,4,1,No,Single,Car,0
+54,92834,34997,52,Bad,Employed,0,39897,5062,1,6,Yes,Married,Home,0
+49,29153,26611,44,Good,Employed,3,41556,8071,3,8,Yes,Single,Home,0
+50,91325,42235,25,Good,Employed,3,2147,7244,2,2,No,Married,Business,0
+18,27999,36057,6,Good,Self-Employed,1,33383,6372,3,5,No,Married,Personal,0
+36,70318,2239,68,No History,Unemployed,2,33715,7105,0,8,No,Married,Business,0
+19,15814,39138,9,Good,Self-Employed,1,38445,3581,2,1,No,Divorced,Home,0
+61,91077,49938,63,Bad,Employed,0,40634,2762,3,6,Yes,Married,Home,0
+43,105474,1125,30,Good,Employed,3,2013,572,3,4,No,Single,Personal,0
+49,17443,46272,52,Good,Self-Employed,1,20081,7705,0,4,No,Married,Education,0
+23,90993,24857,43,Bad,Unemployed,1,16874,614,4,6,No,Married,Personal,0
+49,90916,16398,20,Good,Employed,1,37755,4050,2,8,No,Single,Business,0
+21,88319,7638,68,No History,Employed,0,8733,325,2,3,No,Single,Education,0
+28,32368,7570,26,No History,Employed,2,9479,3740,0,8,No,Married,Business,0
+34,30328,4249,62,No History,Unemployed,1,9825,358,4,9,No,Divorced,Personal,0
+55,71942,10110,58,Good,Self-Employed,0,21304,3777,2,8,No,Married,Education,0
+41,106751,41363,51,Bad,Employed,3,35694,5906,2,3,No,Divorced,Personal,0
+22,114131,14605,19,Good,Employed,4,40050,1721,2,2,Yes,Married,Car,0
+69,42306,13115,22,No History,Unemployed,0,15635,1349,4,1,No,Single,Home,0
+51,100451,40062,44,Bad,Employed,4,48615,3696,0,8,No,Married,Education,0
+23,54915,23911,14,Bad,Employed,1,20760,3896,2,1,Yes,Married,Home,1
+39,52219,39525,11,Good,Employed,1,9490,4260,3,5,No,Single,Car,0
+28,95879,33556,28,Good,Employed,0,21252,9788,4,4,Yes,Married,Education,1
+65,79644,13595,64,Good,Employed,4,39754,9819,1,4,Yes,Married,Home,0
+33,75279,2969,51,Bad,Self-Employed,1,6862,6941,0,3,Yes,Single,Home,0
+50,68028,44753,43,Good,Unemployed,3,44927,3808,3,5,No,Divorced,Education,0
+26,119263,18275,19,Good,Self-Employed,2,4423,5246,2,4,No,Married,Home,0
+23,15126,5470,67,Bad,Unemployed,2,10450,8384,1,3,No,Divorced,Home,0
+33,67329,11225,40,Good,Employed,1,40927,3845,0,8,No,Single,Education,0
+46,42632,43324,24,Good,Self-Employed,4,34841,2577,4,5,No,Divorced,Home,0
+20,80310,42974,35,Good,Employed,1,22554,91,1,9,Yes,Single,Home,0
+37,70176,43759,30,Good,Self-Employed,4,49853,4234,1,9,Yes,Single,Business,0
+53,101066,24196,45,Good,Unemployed,3,31826,8672,3,9,No,Married,Business,0
+36,59327,41287,19,Good,Employed,4,42879,6592,0,2,No,Married,Car,0
+43,83904,14669,31,Good,Employed,1,6825,8128,3,9,No,Married,Business,0
+20,18797,38380,27,Good,Employed,3,43420,1075,3,5,No,Married,Business,0
+36,62882,46141,53,Bad,Employed,0,12454,2513,2,0,No,Single,Car,1
+37,28718,49320,56,Good,Employed,2,24251,8168,4,4,Yes,Married,Home,0
+49,49560,48414,8,Good,Self-Employed,1,20648,6861,1,9,No,Married,Home,0
+24,91589,39006,47,No History,Unemployed,1,40736,8990,0,5,No,Married,Business,0
+69,37116,16577,24,Good,Employed,1,24530,604,4,7,No,Married,Car,0
+58,51244,23473,33,Good,Employed,3,12516,2979,4,8,Yes,Divorced,Home,0
+50,116721,29625,50,Bad,Employed,0,47058,7140,0,2,No,Married,Personal,0
+57,16645,16504,68,No History,Unemployed,4,40544,7065,4,1,No,Married,Education,0
+56,62523,25089,24,Bad,Employed,0,8558,4916,2,3,Yes,Divorced,Education,0
+35,34256,37487,52,Bad,Employed,3,8719,6800,4,7,No,Married,Education,0
+57,116376,1302,19,Bad,Employed,1,4886,597,2,7,Yes,Single,Business,0
+18,115158,32463,43,Good,Employed,2,28185,9724,1,2,No,Single,Education,0
+28,68173,45912,58,Bad,Employed,1,37387,7320,1,3,No,Married,Education,0
+45,52430,30259,66,Good,Unemployed,4,21575,8705,3,2,No,Single,Personal,0
+42,54282,43823,41,No History,Employed,2,46724,5622,2,9,Yes,Married,Home,0
+67,78374,38208,45,Good,Self-Employed,1,43113,1877,1,1,Yes,Single,Personal,1
+40,83244,31659,35,Good,Employed,2,39643,1699,4,3,Yes,Single,Business,0
+48,26694,36840,14,Good,Self-Employed,0,10100,9221,0,5,Yes,Married,Education,0
+47,71264,32890,69,Bad,Self-Employed,3,7856,5780,0,4,Yes,Divorced,Home,0
+59,90060,14598,38,Good,Employed,1,38169,716,2,2,No,Married,Education,1
+52,112416,48055,57,No History,Employed,4,28804,4086,3,1,Yes,Divorced,Education,0
+24,72545,47733,19,Bad,Employed,0,35790,665,4,8,No,Divorced,Business,0
+33,54224,20508,58,Good,Self-Employed,1,30988,7846,2,0,Yes,Single,Education,1
+43,117516,43287,64,Bad,Employed,0,44443,6611,0,8,No,Single,Car,0
+65,112945,14380,46,Bad,Unemployed,4,10912,1079,2,0,No,Married,Home,0
+69,28224,27984,13,Bad,Employed,1,38506,8419,4,6,No,Divorced,Home,0
+66,55738,45633,7,Good,Self-Employed,4,47894,8340,1,5,No,Married,Car,0
+19,40150,9125,46,Good,Self-Employed,2,22368,1069,4,6,Yes,Divorced,Business,0
+18,78731,37059,60,Good,Self-Employed,4,1770,5263,1,2,No,Single,Education,0
+65,64688,5033,21,Good,Employed,2,12305,7951,1,2,No,Single,Education,0
+29,114929,38873,67,No History,Employed,1,9969,1363,1,0,No,Married,Home,1
+22,88509,18087,53,Good,Self-Employed,2,12404,4508,2,3,No,Married,Business,0
+54,23577,41901,35,Bad,Employed,1,8989,1755,0,1,No,Single,Business,0
+49,23070,6704,17,Good,Employed,1,35983,519,2,9,No,Single,Business,0
+26,23666,8848,40,Good,Employed,3,44748,5463,0,7,No,Single,Education,0
+58,72761,22592,16,Bad,Employed,1,39462,7233,4,2,No,Married,Business,0
+52,51368,46743,69,No History,Employed,2,19360,1102,3,6,No,Divorced,Car,0
+36,21783,7924,55,Good,Employed,3,20121,597,4,6,Yes,Divorced,Personal,0
+65,56914,28208,26,Good,Employed,3,26287,3273,2,8,Yes,Married,Business,0
+33,85507,20614,53,Good,Self-Employed,1,49904,5781,2,5,No,Married,Personal,0
+20,94026,1488,25,Good,Self-Employed,4,43429,6256,0,0,No,Married,Education,0
+37,82526,40882,49,Good,Self-Employed,4,34160,7258,2,7,Yes,Single,Business,0
+41,85835,26923,38,Good,Unemployed,3,6789,8780,1,0,Yes,Single,Home,1
+50,60765,49508,66,Good,Employed,1,27181,6554,2,2,No,Single,Education,1
+41,34956,36941,14,Bad,Employed,4,14385,9599,0,4,No,Married,Car,0
+69,102895,30165,40,Good,Employed,1,17061,8002,0,7,Yes,Divorced,Car,0
+28,61240,2667,70,Good,Employed,1,105,4846,1,8,No,Married,Personal,0
+66,52148,27213,13,Good,Unemployed,3,44247,9821,0,6,No,Married,Personal,0
+25,109270,5114,50,Bad,Employed,3,21137,9186,3,8,No,Single,Home,0
+53,19757,37321,52,No History,Employed,0,34714,4798,4,2,No,Married,Home,0
+55,34097,8761,45,Good,Employed,4,5544,6605,2,4,No,Married,Car,0
+57,25395,32116,59,Bad,Employed,4,13275,2986,3,9,Yes,Married,Business,0
+37,31241,34768,51,Good,Self-Employed,4,39753,400,2,7,No,Single,Car,0
+52,118892,49406,52,Good,Employed,2,34550,2855,3,0,Yes,Divorced,Car,1
+65,42696,26426,20,Good,Unemployed,1,19641,3412,2,7,No,Married,Home,0
+42,85480,18772,24,Good,Employed,3,6213,56,1,6,Yes,Divorced,Personal,0
+52,61163,39218,31,Bad,Employed,4,14485,8022,0,0,No,Married,Home,0
+42,34816,4712,57,No History,Unemployed,0,15605,1875,0,9,Yes,Divorced,Home,0
+46,64840,2367,27,Good,Employed,4,37637,4543,1,9,No,Single,Home,0
+35,117547,41957,26,Bad,Unemployed,1,20390,4298,3,5,Yes,Single,Car,0
+63,67853,42781,56,Good,Unemployed,1,9867,3768,4,0,No,Single,Business,1
+35,39917,27200,43,Good,Self-Employed,3,3981,5752,3,1,No,Single,Car,0
+19,111731,4726,25,Good,Self-Employed,2,9493,4833,0,4,No,Married,Education,0
+52,36566,24616,34,Good,Employed,3,5682,1353,4,1,No,Married,Home,0
+33,90452,28723,56,Good,Unemployed,4,5782,4987,2,9,Yes,Married,Home,0
+58,77823,38574,9,Good,Employed,0,29799,6597,4,0,No,Single,Education,1
+53,35806,35958,60,Good,Self-Employed,3,41905,4311,3,5,No,Divorced,Home,0
+50,90520,10108,33,Good,Unemployed,2,16984,2934,1,7,No,Single,Home,0
+21,16759,13178,9,Bad,Unemployed,3,45780,22,2,7,No,Single,Home,0
+50,56949,36643,27,Good,Self-Employed,1,22760,1209,3,7,No,Married,Education,0
+31,107374,32324,50,No History,Employed,4,25993,8940,2,5,No,Married,Car,0
+38,17482,39360,71,Good,Unemployed,4,1524,804,4,2,No,Married,Home,0
+65,39442,18824,39,Bad,Self-Employed,4,49402,8325,0,0,No,Single,Business,0
+37,48719,46360,60,No History,Unemployed,4,26120,4416,3,1,No,Married,Education,0
+25,73066,9927,6,Bad,Self-Employed,4,78,8625,1,4,No,Single,Personal,0
+24,108501,29144,43,Good,Employed,4,35891,5141,4,9,Yes,Single,Education,0
+20,17079,32010,11,Bad,Employed,0,25473,4968,3,4,Yes,Married,Car,0
+34,17717,23443,30,Good,Employed,2,39832,3671,1,9,Yes,Single,Education,0
+50,74676,15437,22,Good,Self-Employed,4,45836,7292,3,0,Yes,Single,Personal,0
+65,42952,45298,66,Good,Employed,2,8417,7001,4,0,No,Married,Business,0
+29,101444,40778,17,Good,Employed,4,13362,2098,3,8,No,Divorced,Personal,0
+68,57460,12207,11,Good,Employed,3,1209,8444,2,1,Yes,Divorced,Education,1
+39,105397,26537,32,No History,Self-Employed,4,37921,5061,4,6,No,Married,Personal,0
+39,87847,36757,13,Bad,Employed,1,4898,9321,3,9,No,Single,Education,0
+63,108607,13040,70,Good,Employed,0,18562,3264,0,3,No,Single,Business,1
+47,104106,42986,62,No History,Employed,3,10871,5435,3,6,No,Single,Business,0
+55,33449,23612,45,Good,Employed,3,7610,8493,2,7,No,Married,Car,0
+55,48536,29441,19,No History,Employed,1,43845,6691,1,4,No,Married,Business,0
+62,79077,7471,40,Good,Employed,4,27382,2763,1,0,Yes,Married,Home,1
+68,53258,36631,53,Good,Employed,0,15791,4005,1,3,Yes,Married,Personal,1
+25,63302,44461,61,Bad,Unemployed,3,35312,3241,0,9,Yes,Single,Personal,0
+44,43865,27523,54,Bad,Unemployed,0,38290,3057,2,2,Yes,Married,Education,0
+44,21645,32348,18,Bad,Employed,3,2370,550,4,9,No,Single,Business,0
+51,53000,2177,66,No History,Unemployed,4,19665,5574,1,4,No,Married,Car,0
+38,41737,5760,54,Bad,Employed,3,4710,5411,2,9,No,Married,Car,0
+47,26485,33779,51,Bad,Self-Employed,3,328,1587,3,9,No,Married,Car,0
+50,53565,22636,67,No History,Self-Employed,2,46451,5920,0,5,Yes,Married,Home,0
+45,40522,17353,13,Bad,Employed,4,38347,5260,2,1,No,Married,Business,0
+64,80155,12556,48,Good,Employed,1,20612,4409,2,6,No,Single,Car,0
+50,70168,28598,25,No History,Employed,1,45890,5783,4,2,Yes,Single,Home,0
+22,67487,12563,44,Good,Employed,4,6794,712,2,0,Yes,Married,Personal,1
+65,27342,47819,54,Bad,Self-Employed,1,32888,5406,4,9,No,Single,Education,0
+36,55806,44790,69,No History,Employed,4,6749,7990,0,2,No,Married,Business,0
+21,63770,9234,67,Bad,Employed,1,46531,7420,0,8,No,Married,Business,0
+52,93623,26519,59,Bad,Employed,2,20608,6843,3,9,No,Divorced,Personal,0
+66,118177,27966,14,Bad,Employed,1,15450,2433,4,5,No,Divorced,Business,0
+34,114785,17173,42,Good,Employed,3,3675,3301,4,5,Yes,Single,Business,0
+61,90629,27987,54,No History,Employed,4,18460,270,1,3,Yes,Divorced,Business,0
+45,67603,14178,46,Good,Unemployed,0,38411,9986,1,7,No,Married,Business,0
+47,96974,40338,22,Good,Employed,0,11560,1079,3,4,No,Married,Home,0
+46,41399,25596,26,Good,Employed,4,32463,5322,0,6,No,Single,Home,0
+63,100382,34174,56,Good,Self-Employed,2,31663,8795,1,8,No,Divorced,Education,0
+23,96244,42974,64,Good,Employed,1,48151,5257,2,4,No,Single,Business,0
+52,91534,5431,44,Bad,Self-Employed,2,3170,7982,0,4,No,Married,Personal,0
+58,70106,28764,60,Good,Self-Employed,0,33123,9777,2,3,No,Single,Car,0
+54,45678,22627,46,Good,Employed,4,28810,6214,4,5,No,Married,Education,0
+41,91218,40310,44,Good,Employed,4,9718,5006,0,1,Yes,Married,Car,0
+46,78230,9906,18,Good,Employed,2,28,3985,3,2,No,Single,Car,0
+66,89055,37914,69,Bad,Employed,2,47599,9587,4,0,No,Single,Business,0
+63,71373,45814,16,Good,Employed,1,17397,8791,4,1,No,Married,Personal,1
+48,46480,46379,24,Good,Employed,3,43662,8705,2,1,Yes,Single,Car,0
+52,100230,14076,16,Good,Employed,3,41787,5991,4,7,No,Married,Car,0
+50,83836,38650,51,Good,Employed,1,45406,6227,1,7,No,Married,Education,0
+69,87258,47881,50,Good,Self-Employed,3,47657,9258,0,1,No,Married,Personal,0
+38,54986,47413,6,Good,Employed,0,2024,7833,1,5,No,Married,Personal,0
+49,39160,7012,45,Bad,Employed,3,38607,2886,2,4,Yes,Single,Car,0
+40,100595,8151,24,Bad,Employed,1,13503,2653,2,2,No,Single,Personal,0
+50,116358,29211,66,Good,Unemployed,3,10303,9280,0,4,No,Single,Education,0
+20,94111,28117,17,No History,Employed,4,17138,4864,4,4,No,Divorced,Education,0
+35,79929,37378,66,Good,Unemployed,2,25345,2514,3,4,Yes,Divorced,Education,0
+42,88506,43652,38,Good,Employed,0,29505,3969,2,2,Yes,Single,Business,1
+59,49911,7894,50,No History,Self-Employed,4,1906,3284,0,2,No,Single,Car,0
+48,102127,14467,13,Good,Employed,4,40167,7740,3,3,No,Divorced,Personal,0
+20,46821,32010,30,No History,Employed,1,7961,4566,4,6,No,Divorced,Education,0
+57,90039,43641,51,Good,Employed,2,26140,2196,2,1,Yes,Divorced,Car,1
+63,75535,13289,35,Good,Employed,2,12031,789,0,9,No,Married,Car,0
+41,99458,45976,52,Good,Employed,0,15128,3475,0,3,No,Married,Business,1
+67,27175,44596,54,Bad,Employed,1,15663,9856,0,3,Yes,Single,Personal,0
+49,69771,24171,52,Bad,Self-Employed,0,34228,1309,2,0,No,Married,Personal,1
+64,101925,35905,23,Bad,Unemployed,3,15682,864,3,9,No,Married,Education,0
+39,81358,21829,71,Good,Employed,4,15193,5389,0,7,No,Married,Education,0
+40,32327,35054,38,Good,Employed,0,28561,3363,4,0,Yes,Married,Car,1
+19,62057,49478,41,Good,Employed,4,43813,8215,0,7,No,Single,Personal,0
+44,21150,45139,24,Good,Self-Employed,1,7766,3003,3,6,Yes,Single,Personal,0
+59,19425,49713,33,No History,Employed,3,29844,8502,2,8,Yes,Married,Education,0
+19,31032,30734,45,Good,Unemployed,1,29432,1231,0,7,Yes,Single,Home,0
+43,17198,8052,20,Bad,Employed,3,29504,7959,0,4,No,Married,Car,0
+34,75500,4654,46,Bad,Employed,3,37146,2711,4,7,Yes,Married,Personal,0
+57,68394,24486,44,Good,Self-Employed,4,40297,6581,4,9,No,Married,Business,0
+50,35079,19743,7,Bad,Self-Employed,1,20858,7705,0,2,Yes,Married,Business,0
+26,51220,49368,68,Good,Employed,1,3071,421,0,9,Yes,Married,Home,0
+60,56874,25489,34,Good,Employed,0,16939,9965,4,6,No,Single,Education,0
+65,28859,9636,71,Good,Unemployed,1,24931,946,3,3,Yes,Married,Education,0
+56,65460,7441,56,Good,Employed,0,44460,9378,1,4,No,Married,Education,0
+46,46419,25611,15,Good,Unemployed,2,1040,1834,1,8,Yes,Married,Business,0
+59,23705,43435,19,Good,Employed,2,2686,1564,0,6,Yes,Divorced,Education,0
+43,57880,13149,56,Good,Self-Employed,2,12666,7332,4,3,Yes,Married,Business,0
+52,38236,35566,44,Good,Self-Employed,1,35321,4944,2,5,No,Single,Home,0
+67,102955,43368,33,Bad,Employed,1,1779,1308,2,9,Yes,Single,Car,0
+42,100514,22675,8,Bad,Unemployed,0,13186,2986,1,6,No,Married,Personal,0
+41,118145,6495,32,Good,Employed,3,16459,386,3,9,No,Married,Home,0
+30,30358,43668,7,Good,Employed,0,20710,6131,1,8,No,Divorced,Business,0
+24,114713,14673,43,Bad,Employed,2,22219,9353,0,3,No,Married,Home,0
+53,109914,12130,8,Good,Employed,0,5057,3258,3,9,No,Married,Personal,0
+62,117870,23668,21,Bad,Self-Employed,3,18733,6121,2,2,No,Married,Car,0
+37,91918,16222,45,Good,Employed,1,19157,4811,4,7,Yes,Married,Personal,0
+18,29596,24669,7,Good,Employed,0,35030,6574,4,0,Yes,Married,Business,1
+25,48572,35068,46,Good,Employed,2,19613,6697,0,8,Yes,Married,Personal,0
+63,93757,24253,17,Good,Employed,2,43076,3933,1,0,Yes,Married,Home,1
+33,16279,10435,40,Bad,Employed,1,49544,1439,0,1,Yes,Single,Education,0
+31,78197,29552,70,Good,Self-Employed,0,17492,6169,4,7,No,Divorced,Home,0
+29,77516,38384,60,Bad,Unemployed,3,20746,4480,2,8,No,Single,Business,0
+68,22083,17393,50,No History,Self-Employed,1,5188,55,4,6,No,Single,Car,0
+40,32771,11617,67,Good,Employed,0,41570,3324,3,2,Yes,Single,Personal,1
+32,44975,39520,54,Bad,Employed,4,29680,6777,4,6,Yes,Single,Car,0
+45,60648,10852,30,Good,Employed,2,37825,105,4,5,No,Married,Business,0
+51,63285,32401,28,Good,Employed,3,36766,3201,3,1,No,Single,Personal,0
+19,34063,7295,29,Bad,Employed,3,8864,669,1,2,No,Single,Home,0
+49,82642,36993,43,Good,Employed,3,36445,8934,4,9,No,Married,Home,0
+40,105093,35084,33,Good,Employed,2,5796,966,0,9,No,Married,Business,0
+39,101143,46105,26,Good,Unemployed,0,47218,307,4,4,No,Single,Personal,0
+68,52599,40575,59,Good,Employed,1,39131,2138,0,9,Yes,Married,Home,0
+42,66920,37451,23,No History,Employed,0,8123,109,3,3,No,Married,Business,0
+39,43529,8227,41,No History,Employed,1,8222,3632,4,1,No,Divorced,Business,0
+39,50954,32910,50,Bad,Employed,3,24074,6728,3,3,Yes,Married,Car,0
+66,42856,37041,58,Bad,Unemployed,0,46422,5684,3,7,No,Single,Home,0
+69,17573,24384,35,Good,Employed,3,29825,6499,1,4,No,Married,Personal,0
+59,93344,1145,65,Good,Employed,4,36839,1915,4,4,No,Married,Home,0
+23,50367,38778,37,Good,Employed,3,41576,556,0,9,Yes,Single,Home,0
+32,117337,17035,33,Good,Employed,3,2786,7619,0,2,No,Divorced,Home,0
+60,114608,4040,49,Good,Employed,1,33638,104,4,7,No,Married,Business,0
+54,75774,43422,46,No History,Self-Employed,4,36964,2047,1,5,No,Divorced,Education,0
+50,38752,27160,68,Good,Self-Employed,3,44564,145,1,1,Yes,Married,Education,0
+25,70029,18633,28,Good,Self-Employed,3,25988,873,1,1,No,Married,Car,0
+61,32685,30344,53,Good,Employed,4,35507,298,0,8,No,Married,Home,0
+61,66693,18014,37,Bad,Self-Employed,4,33708,3238,3,6,Yes,Married,Education,0
+22,70961,15996,62,Bad,Employed,0,33108,8837,1,9,Yes,Married,Car,0
+56,91908,42621,38,Good,Employed,1,29715,6382,0,8,No,Divorced,Business,0
+21,89532,12695,29,Good,Self-Employed,4,23806,2511,0,5,No,Married,Home,0
+23,96994,3852,44,Bad,Employed,4,36901,6596,3,4,Yes,Divorced,Personal,0
+62,71133,17014,39,Good,Employed,2,17043,783,4,0,No,Divorced,Business,1
+49,112425,28042,61,Good,Self-Employed,4,10225,4992,4,5,No,Divorced,Car,0
+69,76268,34755,33,Bad,Employed,1,9752,370,1,5,Yes,Married,Business,0
+47,107201,41390,42,Bad,Employed,3,3457,486,1,2,No,Married,Personal,0
+64,53243,24711,12,Good,Employed,3,42616,7378,3,2,Yes,Single,Business,0
+52,72384,27122,42,Bad,Unemployed,3,9241,3196,1,2,No,Married,Car,0
+57,46653,10160,61,Bad,Unemployed,3,453,9552,3,2,No,Single,Personal,0
+69,41657,28213,70,Good,Unemployed,2,9896,4287,0,6,No,Single,Personal,0
+33,54952,40420,70,No History,Employed,4,21826,2261,1,9,Yes,Single,Business,0
+30,37180,8421,52,Bad,Employed,3,10976,9148,0,1,Yes,Divorced,Personal,0
+67,112432,22400,25,Bad,Employed,0,48640,8572,2,9,No,Divorced,Business,0
+59,93411,34537,24,Bad,Employed,3,33586,238,3,9,No,Married,Home,0
+47,16622,18727,34,Good,Employed,4,4868,6843,2,1,No,Married,Personal,0
+36,63756,47882,65,Good,Employed,3,16396,1105,1,2,No,Married,Business,0
+34,55809,5358,23,Good,Employed,2,31634,1386,0,9,No,Married,Home,0
+36,31725,29482,40,Good,Unemployed,1,12171,9719,1,6,Yes,Married,Personal,0
+45,76396,33117,48,Good,Employed,1,24111,1667,2,2,Yes,Single,Home,1
+43,66226,24164,16,No History,Employed,4,33688,2691,1,6,Yes,Single,Personal,0
+54,96182,32910,54,Bad,Employed,1,21304,7756,4,8,No,Married,Car,0
+43,97565,33496,43,Bad,Unemployed,1,42274,1996,2,9,Yes,Married,Car,0
+40,44402,45311,69,No History,Self-Employed,0,39243,1425,1,3,Yes,Married,Business,0
+26,19263,30371,13,Bad,Self-Employed,4,28253,8023,0,6,No,Divorced,Education,0
+29,111523,39467,39,Good,Unemployed,4,30980,6849,1,8,Yes,Single,Car,0
+18,61828,18625,53,Good,Employed,1,2017,3247,0,7,No,Single,Education,0
+18,62924,34893,61,Good,Employed,1,7957,2592,4,7,Yes,Married,Home,0
+64,89182,11793,70,Bad,Employed,1,48998,1490,1,8,Yes,Single,Home,0
+51,108065,32007,36,Good,Employed,2,42188,1224,4,4,No,Single,Education,0
+49,74052,26766,9,Bad,Employed,3,4792,2587,2,4,Yes,Single,Business,0
+65,26664,40532,55,Good,Employed,2,13237,7714,0,2,No,Married,Personal,0
+42,50737,13323,35,Bad,Unemployed,4,16251,3064,2,4,No,Single,Education,0
+57,116332,46799,64,Bad,Unemployed,0,19252,7804,0,7,Yes,Married,Education,0
+62,104563,47820,50,Bad,Self-Employed,3,10707,832,4,4,Yes,Married,Education,0
+18,44373,46408,9,No History,Self-Employed,0,34206,2440,3,3,No,Single,Education,0
+33,51397,8843,31,Bad,Self-Employed,4,28740,4795,1,7,Yes,Married,Education,0
+56,101145,15210,32,No History,Employed,4,3543,1646,4,6,Yes,Single,Business,0
+22,116371,17456,51,No History,Employed,0,44135,440,0,5,No,Married,Car,0
+39,53709,32367,69,Bad,Self-Employed,0,48288,5956,0,4,No,Divorced,Personal,0
+46,76120,11106,56,Bad,Self-Employed,0,39111,9721,0,4,No,Single,Car,0
+20,34250,38957,55,Good,Employed,4,35031,2367,0,9,No,Divorced,Education,0
+29,36172,3472,11,Good,Unemployed,1,42929,6696,1,1,No,Married,Car,0
+43,26555,7704,64,Good,Employed,0,211,5190,2,3,Yes,Divorced,Business,0
+33,102410,4713,20,Good,Employed,3,46577,4663,3,7,No,Married,Home,0
+68,93617,6051,35,Good,Self-Employed,4,39795,7062,1,7,No,Single,Car,0
+54,68276,11756,47,No History,Employed,2,331,4331,0,0,Yes,Divorced,Personal,1
+39,72492,3475,42,No History,Employed,2,23244,9496,1,1,No,Single,Business,0
+46,68002,37378,47,Bad,Employed,3,8169,3034,4,4,Yes,Single,Home,0
+31,104599,5255,40,Good,Self-Employed,1,22104,9377,0,8,Yes,Single,Business,0
+45,87355,15484,11,Good,Employed,0,41901,3262,3,9,No,Single,Education,0
+22,106248,35503,23,Good,Self-Employed,4,14591,2107,0,6,No,Married,Home,0
+64,39762,9258,34,Good,Employed,0,31711,7036,3,9,Yes,Married,Personal,0
+66,26046,41747,64,Good,Employed,4,48893,4320,3,4,Yes,Divorced,Home,0
+47,111999,36196,52,Good,Unemployed,2,727,5938,2,0,No,Single,Personal,1
+63,43769,46113,22,No History,Employed,0,21359,2747,2,5,No,Divorced,Education,0
+69,68302,41194,27,Bad,Unemployed,3,43822,4677,1,7,No,Divorced,Personal,0
+22,38150,9533,42,Good,Employed,1,36011,7972,1,6,No,Single,Business,0
+29,83247,33581,54,Good,Unemployed,3,49800,4264,3,1,Yes,Single,Car,0
+33,19853,6249,18,Good,Employed,1,37863,3133,0,4,Yes,Married,Business,0
+43,109613,20201,39,Good,Employed,0,46577,1465,4,3,No,Married,Business,1
+43,104399,10686,58,No History,Employed,0,22998,4109,4,8,No,Married,Home,0
+65,36792,47877,56,Good,Employed,1,10929,2211,0,9,Yes,Married,Education,0
+38,74129,33007,8,Good,Self-Employed,2,14842,5539,0,0,Yes,Married,Car,1
+56,89478,1661,47,Good,Employed,4,23519,9735,2,5,No,Single,Personal,0
+53,82298,45843,37,Good,Employed,3,17393,1689,4,2,No,Married,Home,0
+50,46987,31137,56,Bad,Employed,3,34318,9763,3,8,No,Single,Education,0
+47,30850,48556,51,Bad,Employed,3,8995,7727,1,4,Yes,Married,Car,0
+54,27112,43828,26,Bad,Self-Employed,0,28656,7764,2,5,No,Married,Business,0
+40,39058,49604,49,Good,Employed,3,47934,4541,4,8,No,Married,Education,0
+27,60420,11526,16,Good,Self-Employed,4,40260,3541,0,8,No,Divorced,Education,0
+22,53890,4374,6,Good,Self-Employed,4,45269,818,4,7,No,Married,Education,0
+53,81017,26592,68,No History,Self-Employed,1,15567,4521,3,8,No,Married,Business,0
+51,62304,29982,29,Good,Employed,0,28840,1124,2,3,No,Married,Personal,1
+69,47921,1207,18,Good,Self-Employed,4,23831,5660,0,5,No,Divorced,Home,0
+48,16524,36433,16,Bad,Unemployed,2,13265,5641,3,4,No,Married,Personal,0
+27,115424,24197,56,Bad,Self-Employed,0,5424,1129,1,4,No,Single,Car,0
+36,30048,34400,22,Good,Employed,0,20625,1702,2,3,No,Divorced,Home,0
+49,50111,4083,29,Good,Self-Employed,4,14086,2001,3,1,No,Married,Car,0
+18,52904,30328,24,Good,Self-Employed,2,29187,6912,3,5,No,Single,Business,0
+22,69912,47479,42,No History,Self-Employed,1,35929,3878,0,8,No,Married,Personal,0
+62,49008,43891,13,Good,Employed,4,20539,7232,1,0,No,Divorced,Education,0
+21,15060,21103,33,No History,Employed,2,25103,9998,3,6,No,Married,Home,0
+33,89666,40891,10,Good,Self-Employed,0,27874,6331,2,5,No,Single,Education,0
+41,98559,11754,22,No History,Employed,2,9215,6035,3,2,No,Married,Car,0
+33,70337,35447,41,Bad,Self-Employed,0,39385,6523,4,0,No,Married,Education,1
+19,28350,16901,24,Good,Employed,4,22044,8111,2,3,Yes,Married,Education,0
+66,39354,34004,69,No History,Employed,4,11926,8736,2,8,No,Single,Business,0
+45,60186,8446,16,Good,Employed,3,47860,2401,3,1,Yes,Single,Business,1
+49,43145,38211,59,No History,Employed,3,31501,9481,0,2,Yes,Married,Personal,0
+44,49020,49231,50,Bad,Unemployed,3,29774,8974,2,1,No,Married,Car,0
+37,101123,30301,52,Good,Unemployed,4,25008,539,4,1,Yes,Single,Business,0
+41,90186,27116,17,Bad,Self-Employed,1,48928,5615,0,9,Yes,Single,Business,0
+29,100469,42323,26,No History,Employed,4,17560,2956,0,7,Yes,Single,Personal,0
+67,35581,19752,16,Good,Self-Employed,2,24340,8077,0,2,Yes,Married,Home,0
+52,103929,33376,10,Good,Self-Employed,4,24976,3722,2,6,No,Single,Personal,0
+50,38051,17669,61,Bad,Employed,4,48406,5087,0,7,No,Single,Education,0
+50,66474,33916,25,Bad,Employed,0,27626,6460,3,2,No,Single,Education,0
+68,106748,14395,46,Good,Self-Employed,0,32720,2170,0,1,Yes,Married,Business,1
+60,84626,21421,51,Good,Self-Employed,0,35001,3391,4,7,Yes,Married,Business,0
+54,21960,27342,17,Good,Unemployed,4,4700,6942,1,2,Yes,Single,Personal,0
+29,50772,5895,22,Good,Employed,1,43795,1616,4,6,No,Divorced,Personal,0
+20,36520,12023,24,Good,Self-Employed,2,7860,9108,2,0,No,Single,Car,0
+18,64481,11699,31,No History,Employed,2,7526,6458,0,5,No,Single,Education,0
+50,51408,10715,53,Good,Employed,1,38327,2756,0,8,No,Divorced,Personal,0
+57,109006,20169,57,Bad,Employed,1,39500,6853,3,2,No,Married,Home,0
+27,72134,17163,60,Good,Employed,2,2513,7709,0,6,No,Married,Car,0
+60,35491,6782,38,Good,Employed,3,7830,1936,4,5,No,Single,Personal,0
+61,16341,23641,67,Good,Employed,0,14781,3091,2,7,Yes,Married,Business,0
+46,59623,19792,28,Good,Self-Employed,0,7910,968,1,2,Yes,Married,Personal,1
+30,105327,36585,20,Bad,Self-Employed,2,15847,7297,0,2,No,Married,Business,0
+29,15338,31682,32,No History,Employed,1,5649,3203,1,3,No,Single,Business,0
+48,86431,48864,69,Bad,Unemployed,3,9120,6499,0,2,No,Married,Education,0
+63,27254,19880,56,No History,Employed,2,1951,5173,2,8,No,Married,Education,0
+19,66860,39067,58,No History,Employed,0,10165,889,4,3,Yes,Divorced,Personal,0
+68,26344,43685,56,Good,Self-Employed,4,14352,8984,2,5,No,Single,Personal,0
+67,16750,19073,52,Bad,Employed,1,9746,9173,1,7,No,Married,Home,0
+52,69756,37035,9,Bad,Employed,4,43738,7382,0,7,Yes,Single,Car,0
+40,82957,38174,12,Good,Employed,2,28997,3531,1,4,No,Married,Car,0
+34,73053,25837,40,Bad,Employed,0,41954,801,4,4,Yes,Single,Personal,0
+43,85855,18826,53,Good,Self-Employed,3,24183,8234,2,5,Yes,Married,Education,0
+25,30896,25981,50,Good,Employed,4,8804,3349,1,9,No,Single,Home,0
+46,70761,11382,24,Bad,Employed,3,27169,8005,1,6,No,Single,Car,0
+43,77552,5437,68,Good,Employed,0,595,9969,4,9,Yes,Single,Personal,0
+27,92454,6435,43,Good,Self-Employed,4,29592,3201,0,6,Yes,Single,Education,0
+43,105600,25819,64,No History,Employed,3,40643,349,1,3,No,Divorced,Education,0
+51,42935,37875,18,Bad,Self-Employed,3,20823,9759,4,5,Yes,Divorced,Education,0
+68,52641,32982,52,Good,Employed,4,5972,9321,0,6,No,Married,Business,0
+58,44711,34328,66,Bad,Employed,0,15882,9972,0,4,No,Single,Education,0
+24,85342,13329,36,Good,Employed,3,858,583,2,4,Yes,Married,Personal,0
+21,27182,26169,27,Good,Employed,2,5519,3377,4,1,No,Married,Home,0
+67,102833,22932,48,No History,Employed,4,23769,6028,0,6,No,Divorced,Personal,0
+62,71276,35594,59,Bad,Employed,1,25020,7694,2,5,No,Married,Education,0
+28,34541,12421,15,Good,Unemployed,1,42748,6196,3,0,Yes,Married,Home,1
+46,109457,46033,47,Bad,Employed,0,37085,7083,4,3,Yes,Divorced,Car,0
+53,97310,8629,69,No History,Self-Employed,2,19838,3401,3,2,No,Divorced,Car,0
+42,59813,9325,26,Good,Employed,3,44912,3185,0,2,No,Single,Personal,0
+38,52198,29495,71,Good,Employed,1,12879,5285,4,6,Yes,Single,Home,0
+53,23820,32750,46,Good,Employed,0,33798,9354,2,9,Yes,Married,Personal,0
+27,39070,30619,29,Bad,Unemployed,2,42255,6772,0,3,No,Married,Home,0
+54,84768,41461,40,Bad,Employed,2,24290,8490,4,7,No,Single,Home,0
+26,26122,9264,61,Bad,Employed,0,46073,3347,4,8,Yes,Single,Personal,0
+41,95559,13686,35,No History,Employed,0,10255,788,3,2,No,Married,Home,0
+52,88543,47484,62,Bad,Employed,3,1447,4945,0,4,Yes,Married,Education,0
+66,98441,25226,52,Good,Employed,0,43005,2889,2,3,No,Single,Home,1
+52,56786,7721,40,Good,Employed,3,29195,9569,2,9,No,Married,Home,0
+65,109934,21609,24,Good,Employed,3,2850,5273,0,5,No,Married,Personal,0
+53,114804,8373,13,Good,Employed,4,28400,3272,0,9,Yes,Married,Car,0
+35,21737,39675,31,Bad,Self-Employed,2,11953,9069,1,3,No,Single,Business,0
+66,51062,49895,35,No History,Employed,2,40874,5234,3,7,Yes,Married,Home,0
+56,69237,29937,12,Good,Employed,2,23535,9769,0,2,Yes,Married,Business,1
+49,66571,6656,70,Good,Employed,4,10000,6902,0,4,No,Single,Home,0
+41,40510,9984,41,Bad,Self-Employed,3,9503,7612,1,0,No,Married,Personal,0
+40,34426,30984,30,Good,Employed,3,15493,2492,1,5,Yes,Single,Personal,0
+49,52265,9286,42,Good,Employed,0,4055,6745,4,4,Yes,Single,Home,1
+54,32850,6901,6,Good,Employed,4,38170,9574,2,7,No,Married,Personal,0
+29,81150,32552,20,Good,Employed,0,32408,4240,3,8,No,Single,Personal,0
+66,102312,26709,42,No History,Employed,4,42049,2322,4,7,Yes,Single,Home,0
+30,104613,32055,18,Good,Self-Employed,0,34440,5298,0,7,No,Married,Car,0
+40,89910,38685,13,Good,Self-Employed,1,28251,1861,1,2,No,Single,Home,0
+42,67375,9429,10,Good,Self-Employed,2,4532,6620,2,3,No,Divorced,Car,0
+52,50435,15716,65,No History,Employed,2,4924,4047,4,3,No,Married,Personal,0
+58,111443,49563,6,Good,Employed,3,48037,7581,2,4,Yes,Single,Car,0
+47,72132,12138,41,Good,Employed,1,12546,7320,1,8,No,Single,Personal,0
+34,93945,36298,40,Good,Employed,2,26579,1098,4,8,No,Married,Car,0
+66,97050,24429,71,Good,Employed,3,6085,5247,4,9,No,Married,Car,0
+37,110402,6772,68,Good,Self-Employed,1,12390,1734,2,0,No,Single,Home,1
+65,17983,49244,28,Bad,Employed,2,13280,4663,1,7,No,Single,Car,0
+42,112241,49519,14,Good,Employed,0,24118,5909,0,0,Yes,Married,Personal,1
+39,35662,36732,39,Good,Employed,4,4864,3416,4,1,Yes,Single,Home,0
+30,38510,40905,51,Bad,Employed,1,42084,6302,0,6,Yes,Divorced,Car,0
+36,93187,18347,9,Good,Employed,3,33989,7593,1,7,No,Married,Home,0
+66,55998,17920,35,Good,Self-Employed,1,35628,680,4,0,No,Married,Business,1
+53,71846,32822,8,Good,Employed,3,26849,8163,4,2,No,Single,Home,0
+29,109071,47659,19,No History,Self-Employed,1,27566,2070,0,6,Yes,Single,Business,0
+58,21640,41108,65,Good,Self-Employed,3,10702,6668,3,8,No,Married,Business,0
+36,59547,24563,50,No History,Self-Employed,2,41196,8001,0,7,No,Single,Home,0
+29,69620,8967,39,Bad,Employed,0,15385,9921,0,7,No,Single,Personal,0
+26,30317,46183,50,Good,Employed,2,9336,2191,3,8,Yes,Married,Personal,0
+24,22564,12871,66,No History,Employed,0,31225,8859,1,9,Yes,Single,Personal,0
+45,42345,29763,21,Good,Self-Employed,2,36021,9804,1,2,No,Married,Education,0
+31,109223,12916,71,Good,Employed,2,3782,7586,4,7,No,Married,Business,0
+48,94273,9734,45,Bad,Unemployed,1,23341,8872,2,0,Yes,Married,Home,1
+69,89859,34613,22,Bad,Employed,4,49918,9164,2,7,No,Divorced,Personal,0
+36,95765,29179,39,Bad,Employed,3,24094,2846,4,6,Yes,Married,Personal,0
+64,89038,36262,21,Good,Employed,3,49111,2463,2,7,No,Single,Home,0
+33,67393,13677,65,Good,Employed,3,23866,6837,0,0,No,Single,Business,1
+22,81081,19268,71,Bad,Employed,0,19049,4922,0,5,Yes,Married,Home,0
+52,117650,13330,71,Good,Self-Employed,3,42719,4392,3,6,No,Married,Education,0
+29,44430,21733,18,Good,Self-Employed,3,30992,3183,3,4,Yes,Single,Education,0
+42,90532,38947,61,Good,Self-Employed,1,49037,3167,4,4,Yes,Divorced,Home,0
+69,42788,28286,36,Good,Unemployed,2,14567,2997,4,6,No,Married,Business,0
+38,110505,7610,39,No History,Self-Employed,3,44451,6521,4,2,Yes,Single,Personal,0
+53,63543,7430,44,Good,Employed,4,3513,3227,0,5,Yes,Married,Education,0
+40,28919,40922,13,No History,Self-Employed,3,49647,6564,2,6,Yes,Single,Education,0
+33,84346,14828,60,Good,Employed,0,13335,9920,4,0,Yes,Married,Business,1
+56,111122,43913,32,Bad,Employed,0,44140,2024,4,1,Yes,Married,Education,1
+62,54974,32497,58,Good,Self-Employed,0,38590,329,0,3,Yes,Single,Education,1
+59,31371,40256,44,Good,Employed,3,14837,2486,0,7,No,Single,Business,0
+56,60084,37618,70,Good,Employed,1,12122,1155,0,9,Yes,Divorced,Home,0
+31,44629,47332,22,Good,Employed,4,34840,4477,2,5,No,Married,Personal,0
+48,66184,27526,35,Good,Employed,3,31007,2185,4,0,Yes,Divorced,Personal,1
+22,76916,31158,58,No History,Unemployed,1,41297,7086,1,9,Yes,Single,Education,0
+52,88972,26032,18,Bad,Employed,1,27684,2317,1,4,Yes,Single,Personal,0
+40,77187,38846,26,Good,Employed,3,26393,3621,4,6,No,Single,Home,0
+46,27984,45936,24,Good,Employed,3,22754,4491,4,5,No,Married,Education,0
+60,48039,30794,58,Good,Employed,1,20799,2511,4,8,No,Single,Personal,0
+28,100431,6448,24,Good,Unemployed,1,38727,7842,4,7,Yes,Single,Car,0
+35,98691,29861,62,Bad,Employed,1,9107,8641,2,3,No,Married,Car,0
+64,73606,29141,30,No History,Employed,3,5993,9546,1,4,Yes,Married,Car,0
+29,25616,10074,36,Good,Self-Employed,1,30805,7848,3,6,Yes,Single,Car,0
+26,117665,7406,60,Good,Unemployed,0,28114,5404,1,7,No,Married,Car,0
+27,65072,32823,28,Good,Self-Employed,3,37789,5393,1,4,Yes,Married,Education,0
+61,39574,24291,37,Bad,Self-Employed,0,46314,1293,0,8,No,Single,Business,0
+34,18430,42568,67,Good,Employed,2,42942,2465,4,9,Yes,Single,Business,0
+55,27676,33003,15,Bad,Employed,3,16138,3175,4,3,No,Single,Education,0
+24,25816,47851,59,Bad,Employed,2,44527,7849,4,3,No,Married,Education,0
+63,47733,35406,57,Good,Unemployed,1,9190,9425,0,7,No,Married,Home,0
+30,100680,24312,25,Bad,Employed,1,26723,9629,2,0,Yes,Single,Business,1
+57,17050,44108,37,Good,Employed,4,12886,8444,2,7,Yes,Single,Car,0
+59,48933,2382,19,Bad,Employed,1,16779,8210,3,4,No,Divorced,Education,0
+26,39951,35171,55,Good,Employed,2,28174,2759,2,0,Yes,Divorced,Car,1
+67,47413,42779,33,Good,Employed,1,29086,5255,2,3,No,Married,Business,0
+44,49801,4292,58,No History,Unemployed,3,17322,8414,4,1,No,Divorced,Personal,0
+19,70619,42779,29,No History,Employed,1,42596,2,1,3,Yes,Married,Personal,0
+22,47913,34187,27,Bad,Self-Employed,4,35278,8130,2,7,No,Married,Education,0
+46,55600,13411,35,Good,Self-Employed,1,18033,1259,2,4,No,Single,Home,0
+54,72775,38285,68,Bad,Employed,2,20074,8190,0,0,Yes,Married,Car,1
+55,105816,16422,9,Good,Employed,2,3435,4323,3,6,Yes,Single,Education,0
+36,105093,43468,64,No History,Employed,1,35969,5773,0,0,No,Married,Home,1
+25,50400,33371,13,Good,Employed,2,28942,2568,4,8,Yes,Divorced,Car,0
+65,19494,6693,17,No History,Self-Employed,2,29059,1885,1,2,No,Married,Business,0
+62,95688,34535,36,No History,Employed,4,47921,7060,3,2,Yes,Single,Personal,0
+18,104431,15818,39,Bad,Employed,3,32826,7844,0,5,No,Single,Home,0
+39,89691,32238,54,Good,Employed,4,30297,6111,2,9,Yes,Single,Car,0
+69,112419,31874,62,Good,Unemployed,0,43890,9491,2,5,No,Single,Education,0
+34,58001,27715,31,No History,Self-Employed,4,21322,2338,3,5,No,Married,Car,0
+24,82364,28605,23,Good,Self-Employed,1,35739,9268,2,0,Yes,Divorced,Education,1
+42,60028,35317,43,No History,Self-Employed,3,9719,3758,0,4,Yes,Single,Personal,0
+62,112659,32174,55,Good,Employed,1,14017,4810,0,5,No,Single,Personal,0
+21,52573,10956,13,Good,Self-Employed,0,8314,9139,2,7,No,Married,Car,0
+53,15806,39908,46,No History,Employed,3,28295,6791,2,0,Yes,Single,Car,0
+23,71638,11837,11,Bad,Self-Employed,2,9628,7171,4,4,No,Divorced,Education,0
+48,44757,4716,49,Good,Self-Employed,4,42122,2731,1,2,Yes,Single,Education,0
+36,49636,5481,69,Good,Employed,1,11492,869,3,1,Yes,Single,Home,1
+61,95097,25282,34,Good,Self-Employed,0,36113,5166,0,7,No,Single,Home,0
+56,63280,7548,33,Bad,Unemployed,2,15357,93,3,6,No,Single,Home,0
+44,39262,38605,16,Good,Employed,4,33329,2987,4,9,Yes,Married,Car,0
+27,95435,8758,70,No History,Self-Employed,2,20365,9967,0,6,No,Single,Home,0
+43,77211,44668,24,No History,Employed,4,39029,8627,4,4,Yes,Married,Car,0
+36,69842,24177,14,Good,Employed,3,1737,4947,4,8,No,Married,Personal,0
+56,71979,25022,32,Bad,Employed,2,9096,6651,2,4,No,Single,Business,0
+20,96470,41761,39,Good,Employed,2,19938,6979,3,1,No,Single,Personal,1
+62,53197,6542,49,Good,Unemployed,2,12682,6794,3,2,No,Married,Car,0
+30,56844,26476,20,No History,Unemployed,3,27499,6524,2,3,Yes,Married,Car,0
+67,79754,31784,56,Good,Self-Employed,0,44491,3144,3,4,No,Divorced,Business,0
+45,116868,23740,18,Good,Employed,4,44866,3587,2,2,No,Single,Education,0
+37,49157,25817,54,Good,Unemployed,2,41894,76,0,6,Yes,Single,Education,0
+45,92129,48596,61,Good,Employed,3,46157,9007,4,4,No,Single,Education,0
+25,55042,17052,56,Good,Unemployed,0,41034,8959,4,4,Yes,Married,Home,0
+58,76665,36153,42,Bad,Employed,4,294,6553,3,5,No,Married,Education,0
+56,97856,48076,22,Bad,Employed,3,32536,8297,1,6,Yes,Married,Home,0
+18,42376,1671,63,Bad,Self-Employed,4,24596,6694,4,9,Yes,Married,Home,0
+20,70554,1163,34,Good,Employed,2,32649,2873,2,9,Yes,Single,Education,0
+30,29199,42424,38,Good,Employed,0,11434,3346,1,7,No,Married,Education,0
+45,96412,45002,65,Good,Employed,3,38098,7024,1,8,No,Divorced,Business,0
+66,65948,5795,60,Good,Employed,0,4655,3148,4,3,Yes,Single,Business,1
+42,88781,11634,15,Good,Employed,2,17493,9657,4,4,Yes,Married,Home,0
+50,87750,5798,52,Good,Employed,0,46228,244,4,4,Yes,Divorced,Business,1
+55,81262,23420,28,Good,Employed,0,3771,2625,2,7,No,Married,Home,0
+23,61600,30300,26,Good,Employed,1,8563,3849,1,8,No,Married,Car,0
+61,91898,25345,18,No History,Self-Employed,0,17558,9597,3,6,Yes,Single,Home,0
+62,77483,11749,38,No History,Employed,4,33932,9173,2,4,Yes,Married,Home,0
+49,33297,39595,29,Bad,Unemployed,3,42243,7737,0,2,No,Single,Business,0
+62,45448,26121,16,No History,Unemployed,1,26567,8333,4,0,Yes,Married,Car,0
+64,41172,38487,22,Bad,Employed,3,32376,892,1,8,Yes,Single,Personal,0
+38,57874,29411,52,Good,Self-Employed,3,21922,5487,2,4,Yes,Married,Personal,0
+33,22657,34361,30,Good,Self-Employed,2,12388,7251,0,8,No,Married,Personal,0
+38,99386,22223,26,Bad,Unemployed,2,29332,7310,2,9,No,Married,Car,0
+28,40425,8394,17,Bad,Employed,1,46737,2399,2,3,No,Single,Education,0
+54,41685,15056,42,Bad,Employed,2,23495,4640,3,4,Yes,Single,Car,0
+53,39578,29380,47,Bad,Self-Employed,2,8434,2960,3,3,No,Married,Business,0
+52,43831,27035,22,Good,Self-Employed,2,20991,7325,2,1,Yes,Married,Home,0
+36,22906,31620,53,Bad,Self-Employed,3,27472,1469,0,0,No,Married,Home,0
+37,76413,20877,33,No History,Employed,1,40030,3374,1,7,No,Single,Business,0
+35,69028,44404,46,Good,Unemployed,3,26849,8847,1,3,No,Married,Business,0
+64,22287,31911,52,Bad,Unemployed,4,1541,8234,4,4,Yes,Married,Home,0
+58,48660,33784,23,Good,Employed,3,2765,7923,4,5,Yes,Married,Education,0
+66,90758,4191,18,Bad,Employed,4,43074,5122,1,7,No,Married,Education,0
+31,75504,34160,18,Bad,Employed,0,37259,9852,2,7,No,Married,Education,0
+32,74720,26000,36,Good,Self-Employed,0,29283,5387,2,6,Yes,Single,Business,0
+48,117979,40040,7,Bad,Self-Employed,4,35851,7631,3,3,No,Single,Home,0
+18,49701,4631,21,Good,Self-Employed,4,34625,7226,3,5,No,Married,Home,0
+20,98300,7172,14,Bad,Employed,3,769,5108,4,3,No,Single,Home,0
+33,32674,43080,43,Good,Employed,4,17806,2224,1,6,No,Married,Car,0
+40,98560,24561,59,Bad,Employed,1,24982,2110,2,0,Yes,Married,Car,1
+28,38874,25817,61,Good,Employed,0,2972,957,1,4,Yes,Divorced,Personal,0
+29,58642,21281,50,Bad,Self-Employed,0,18256,7146,0,9,Yes,Married,Car,0
+27,112820,29671,39,Good,Unemployed,4,38367,560,1,9,No,Single,Education,0
+49,80160,26364,14,No History,Unemployed,2,18653,9522,0,3,Yes,Single,Education,0
+33,32602,42674,13,No History,Unemployed,2,38043,7413,3,6,No,Married,Education,0
+25,118320,28425,12,No History,Employed,4,21133,1312,3,8,Yes,Single,Education,0
+55,103801,29602,41,Bad,Employed,1,39339,1821,4,4,Yes,Married,Personal,0
+29,40931,24253,23,Bad,Self-Employed,2,25757,5646,1,3,No,Married,Education,0
+41,109377,24472,8,Good,Unemployed,4,37840,4945,1,8,Yes,Single,Business,0
+45,44192,9080,33,Good,Employed,1,42399,5374,0,4,Yes,Single,Business,0
+25,61542,8099,49,Good,Employed,1,44013,2651,3,8,No,Married,Business,0
+45,57520,26431,26,Bad,Employed,3,32069,9933,0,7,Yes,Divorced,Car,0
+53,79772,32186,33,No History,Self-Employed,1,14706,4701,3,3,Yes,Single,Home,0
+43,73762,48684,59,Good,Employed,2,38231,2877,0,6,Yes,Divorced,Personal,0
+25,65106,31111,59,No History,Employed,2,27909,5582,3,4,No,Married,Business,0
+67,96121,40851,70,Bad,Employed,4,40218,5390,0,9,No,Divorced,Business,0
+45,40559,23614,26,Bad,Employed,4,11095,4083,3,3,No,Single,Education,0
+45,48742,27724,18,Good,Unemployed,1,20343,745,0,4,Yes,Single,Business,0
+54,84669,42991,62,Good,Employed,0,26469,8749,1,4,Yes,Married,Education,1
+58,95199,5940,54,Good,Self-Employed,3,1313,941,4,8,No,Divorced,Education,0
+53,36754,29758,59,Bad,Self-Employed,0,7847,4023,0,8,No,Married,Home,0
+44,18972,37224,15,Good,Unemployed,1,9166,2296,4,5,Yes,Married,Car,0
+34,85831,8788,58,Good,Employed,1,9930,939,1,3,Yes,Divorced,Education,1
+26,56873,29082,49,No History,Unemployed,0,3285,1610,1,1,No,Single,Education,0
+50,109661,25034,52,Bad,Employed,3,35863,6300,3,2,No,Married,Home,0
+37,24903,36479,58,No History,Unemployed,0,16704,1725,4,1,Yes,Divorced,Education,0
+30,18020,12280,51,Good,Unemployed,4,18705,9176,2,4,Yes,Single,Personal,0
+45,56755,19052,18,Good,Employed,2,555,9779,3,5,Yes,Single,Car,0
+65,100956,17531,42,Bad,Employed,4,21323,9528,4,4,Yes,Married,Personal,0
+46,101988,23804,29,Good,Employed,2,5432,8853,0,1,No,Single,Business,1
+30,60648,29903,7,Good,Employed,1,1386,7187,0,4,No,Single,Car,0
+63,118537,45857,19,Good,Employed,3,44007,32,1,8,No,Divorced,Business,0
+52,24516,11142,15,Good,Employed,0,10619,5985,2,3,Yes,Married,Education,0
+23,17396,49355,40,Good,Employed,3,6854,3414,0,9,Yes,Married,Home,0
+35,99082,10866,30,Good,Employed,0,42964,1156,4,1,Yes,Married,Personal,1
+68,34129,5531,8,Good,Employed,4,48801,3126,4,2,Yes,Single,Business,0
+22,16591,46454,22,Good,Employed,4,7637,8252,0,2,No,Single,Education,0
+64,26303,39098,17,Bad,Employed,0,21225,1543,4,8,Yes,Single,Personal,0
+42,45561,39278,59,Good,Employed,3,45730,271,4,3,Yes,Single,Personal,0
+19,86719,29138,29,Bad,Employed,0,26739,5295,1,0,Yes,Married,Business,1
+27,107108,28065,34,Good,Employed,1,47708,4076,2,0,No,Married,Education,1
+47,114616,30956,48,Good,Unemployed,4,10618,5902,1,6,No,Married,Home,0
+67,101231,42732,30,Bad,Employed,1,36561,2709,2,6,No,Single,Business,0
+62,22314,40261,65,Good,Employed,4,7373,9346,4,1,Yes,Single,Personal,0
+22,34623,11759,70,Good,Employed,4,35281,5221,2,8,No,Married,Personal,0
+50,82675,6439,33,Good,Self-Employed,2,20187,9937,4,8,Yes,Married,Car,0
+18,111826,48241,21,No History,Unemployed,1,2327,8529,4,4,Yes,Single,Education,0
+35,80082,43533,52,Good,Unemployed,1,32391,6722,1,2,No,Married,Car,0
+49,98624,29270,63,Good,Self-Employed,2,41577,8201,1,2,Yes,Single,Home,0
+64,48130,14279,32,Bad,Employed,3,18549,4144,3,2,No,Single,Business,0
+66,66756,40279,58,Good,Employed,1,39220,5606,0,5,Yes,Married,Personal,0
+28,112624,45251,47,Good,Employed,0,7642,6766,3,3,No,Single,Education,1
+38,41292,24888,64,Good,Unemployed,2,14435,730,3,7,No,Married,Personal,0
+43,101206,18630,52,Bad,Self-Employed,1,33760,4890,2,4,No,Single,Car,0
+42,84274,36144,39,Good,Self-Employed,3,38192,1648,4,0,No,Single,Car,0
+39,17469,32182,42,Good,Employed,1,4381,4228,4,8,No,Single,Business,0
+44,68947,26538,11,Good,Self-Employed,4,31047,2130,4,0,Yes,Divorced,Education,0
+66,37534,12824,12,Bad,Employed,0,19558,4366,0,5,No,Married,Education,0
+30,78620,33125,30,Good,Employed,2,30782,1506,2,0,No,Divorced,Business,1
+50,63874,7979,38,No History,Employed,4,4782,2158,2,2,Yes,Married,Car,0
+51,64708,27189,60,Good,Employed,3,25881,2916,4,9,No,Married,Car,0
+58,89553,43600,63,No History,Employed,4,40228,3229,3,4,No,Single,Car,0
+52,83344,13504,12,No History,Unemployed,4,29409,9858,0,9,No,Single,Personal,0
+18,64138,21669,62,Good,Employed,3,19462,6265,3,6,Yes,Single,Home,0
+38,69302,7910,17,Good,Employed,4,2983,4136,1,9,No,Single,Car,0
+65,62638,47857,21,Good,Employed,2,31933,2689,2,7,Yes,Married,Home,0
+23,93249,35964,48,Good,Employed,1,46950,7190,2,8,Yes,Single,Home,0
+45,17719,21131,12,Bad,Self-Employed,4,2523,2810,3,5,No,Single,Education,0
+34,37890,26227,56,Good,Self-Employed,2,9677,6152,0,8,Yes,Single,Business,0
+22,92236,6978,37,Good,Self-Employed,1,10292,12,2,7,No,Married,Personal,0
+48,51509,22991,13,Good,Unemployed,1,15089,5938,3,8,Yes,Married,Home,0
+22,57534,18153,50,No History,Self-Employed,4,4581,7999,0,9,Yes,Divorced,Personal,0
+55,117302,34548,64,Good,Employed,2,11907,7219,3,3,Yes,Single,Education,0
+20,107241,43676,9,Good,Self-Employed,4,5609,5328,0,8,No,Single,Car,0
+40,33787,40071,34,Good,Employed,3,44143,3621,4,6,No,Single,Home,0
+54,63845,48454,34,No History,Employed,1,22936,3683,0,4,Yes,Divorced,Business,0
+54,72932,4983,33,Bad,Employed,4,42725,7872,1,4,Yes,Single,Education,0
+27,107124,10503,49,Good,Self-Employed,1,45723,5310,4,0,Yes,Married,Personal,1
+27,106659,30921,9,Good,Self-Employed,2,33988,652,3,1,No,Married,Car,0
+36,48062,17905,14,Good,Employed,0,29506,5799,4,9,Yes,Single,Personal,0
+34,90713,46838,10,Good,Self-Employed,4,13163,8812,4,2,No,Single,Business,0
+38,102263,24953,61,No History,Unemployed,4,46057,3790,3,7,No,Single,Home,0
+31,110756,27806,55,Bad,Employed,1,12537,1645,3,5,No,Divorced,Business,0
+26,75461,46000,20,Good,Employed,2,22419,4512,1,9,No,Married,Personal,0
+63,90418,23168,37,No History,Self-Employed,3,42578,4759,3,4,No,Married,Personal,0
+18,81672,5583,33,Good,Employed,2,9455,5874,2,0,Yes,Married,Business,1
+68,49832,39714,27,Bad,Self-Employed,4,9063,3688,2,8,No,Married,Business,0
+62,46966,40896,22,No History,Employed,3,834,7689,1,2,No,Married,Business,0
+30,87545,12889,64,Good,Employed,2,32214,1379,0,2,Yes,Single,Car,1
+21,27987,28413,62,Bad,Self-Employed,0,27398,4243,0,1,No,Single,Personal,0
+18,52311,13275,31,Good,Self-Employed,1,34492,9580,2,3,Yes,Single,Education,0
+66,46575,3461,30,Good,Self-Employed,2,2413,6507,3,1,Yes,Married,Car,0
+57,78852,15291,15,Good,Unemployed,2,9505,7819,1,8,Yes,Single,Car,0
+49,16007,47804,50,Good,Self-Employed,0,37266,8593,0,9,No,Married,Car,0
+51,85981,12435,16,Bad,Self-Employed,4,2105,2653,0,6,No,Single,Education,0
+45,91242,28935,58,No History,Employed,1,2568,5611,4,7,No,Divorced,Business,0
+48,62517,34453,33,Bad,Employed,2,42098,6127,2,2,Yes,Single,Personal,0
+25,44257,19544,70,No History,Employed,3,49361,3923,3,5,No,Single,Home,0
+56,102272,13258,54,Bad,Self-Employed,2,37679,8459,1,9,Yes,Divorced,Home,0
+43,57207,31841,52,Good,Employed,1,49385,5912,0,5,No,Married,Personal,0
+51,28281,49758,57,Good,Employed,2,33560,5130,4,0,Yes,Divorced,Education,1
+20,76246,11736,59,Good,Employed,0,14195,5439,2,5,Yes,Single,Home,0
+67,16435,38643,65,Bad,Self-Employed,2,46669,7880,2,2,Yes,Single,Car,0
+29,113875,44950,62,No History,Unemployed,2,15762,6449,1,2,No,Married,Home,0
+18,115686,35964,52,Good,Employed,3,41294,1725,0,2,No,Divorced,Personal,0
+61,106357,29044,36,Bad,Unemployed,0,15898,9304,1,9,No,Single,Car,0
+22,41660,40933,51,Bad,Employed,0,21577,7522,1,9,No,Divorced,Home,0
+47,20084,16997,31,Good,Employed,2,1214,4784,4,7,No,Married,Personal,0
+47,97197,15215,10,Good,Unemployed,3,20803,9472,2,4,No,Married,Education,0
+34,28507,34069,57,Good,Employed,2,48114,1232,3,3,No,Single,Personal,0
+65,87595,24911,59,Good,Unemployed,2,23698,8808,2,8,Yes,Single,Education,0
+64,98807,18030,38,Good,Employed,1,32980,8338,2,8,Yes,Divorced,Car,0
+40,60539,30334,55,Good,Employed,1,1658,7446,4,0,No,Divorced,Personal,1
+32,22491,15571,43,Good,Unemployed,3,12270,4616,3,1,No,Married,Business,0
+54,65192,43719,32,Good,Employed,4,46797,4725,0,7,Yes,Single,Business,0
+38,95395,29927,20,No History,Unemployed,1,37792,3677,3,4,No,Single,Business,0
+31,78888,21714,66,Good,Unemployed,4,45807,6287,0,6,No,Married,Business,0
+19,88609,44541,26,Bad,Employed,0,22301,8480,3,0,Yes,Single,Business,1
+28,24077,24387,51,Good,Employed,1,5141,1409,1,9,No,Single,Education,0
+68,35953,29444,11,Good,Employed,1,38756,8205,3,4,No,Single,Personal,0
+56,91919,49908,43,No History,Employed,3,13777,256,4,2,No,Married,Car,0
+55,82889,20921,67,Good,Employed,4,38346,1721,0,9,Yes,Single,Business,0
+51,38821,14057,67,Good,Employed,1,29441,1423,2,1,No,Married,Business,0
+55,52567,46268,51,Bad,Employed,1,47819,4953,4,1,No,Married,Car,0
+67,39860,25858,18,Good,Employed,3,28469,2990,0,8,No,Married,Car,0
+51,36195,49689,8,Good,Unemployed,3,3845,1195,0,3,No,Married,Business,0
+35,92475,45638,11,Good,Self-Employed,4,44650,4559,2,3,Yes,Single,Education,0
+47,105874,27062,13,Good,Self-Employed,0,23290,4365,1,6,No,Married,Car,0
+32,102266,37850,49,Good,Employed,0,47015,1244,4,9,Yes,Married,Personal,0
+44,36427,47486,38,Good,Self-Employed,2,30699,6766,2,9,No,Married,Personal,0
+68,115732,21567,55,No History,Employed,1,44252,5302,2,1,No,Divorced,Education,0
+51,42083,30739,16,Bad,Self-Employed,4,33146,1306,1,2,No,Married,Home,0
+69,102046,44285,33,Bad,Unemployed,1,3293,2402,4,2,No,Married,Education,0
+55,72372,4754,46,Bad,Employed,4,44398,496,2,5,No,Single,Business,0
+50,59064,28044,21,No History,Self-Employed,4,46428,3399,1,2,Yes,Married,Home,0
+41,22813,2724,53,Good,Self-Employed,4,16608,909,4,4,No,Married,Business,0
+32,46598,2376,61,No History,Unemployed,1,737,372,3,3,Yes,Single,Personal,0
+47,108106,9706,69,Bad,Self-Employed,3,16619,6236,0,2,No,Married,Car,0
+59,42082,9894,64,Bad,Employed,1,12470,1344,1,7,Yes,Single,Business,0
+68,44241,19037,67,Good,Employed,4,49863,8515,0,9,No,Married,Personal,0
+34,111214,19450,16,Good,Employed,2,22372,2431,3,2,No,Married,Education,0
+22,59569,17406,23,Good,Self-Employed,0,16117,4670,2,5,No,Married,Business,0
+46,26745,30725,24,Bad,Employed,4,14779,2784,2,6,Yes,Divorced,Personal,0
+21,41029,6926,60,Good,Unemployed,2,29294,9407,4,6,No,Single,Car,0
+27,28025,40019,31,Bad,Employed,3,21630,1695,1,1,No,Single,Business,0
+34,116660,10496,11,Good,Employed,4,40039,1907,1,2,No,Single,Personal,0
+27,29288,37068,9,Good,Employed,2,49900,4814,4,9,No,Divorced,Business,0
+34,104186,30806,34,Good,Self-Employed,4,12178,780,0,9,No,Married,Car,0
+37,21540,23663,64,Good,Employed,1,19935,1019,2,3,No,Married,Business,0
+41,112768,42321,22,Good,Employed,2,47258,1403,2,6,Yes,Single,Business,0
+22,96958,37495,48,Good,Employed,1,22784,1426,1,1,No,Married,Personal,1
+51,83878,23656,71,No History,Employed,1,23027,8855,1,2,No,Single,Home,0
+23,56846,26860,39,Good,Employed,2,31008,5868,4,6,No,Married,Business,0
+19,116148,17832,13,Good,Self-Employed,0,46631,10,3,6,Yes,Married,Home,0
+30,90932,39787,18,Bad,Employed,2,1823,6330,0,9,No,Married,Education,0
+60,32482,49231,13,No History,Employed,0,6852,9230,3,2,No,Married,Business,0
+60,38411,22727,70,Bad,Self-Employed,4,13072,2825,3,0,Yes,Married,Home,0
+65,65975,43815,48,Good,Unemployed,4,11133,7464,1,2,No,Married,Education,0
+28,75545,30545,44,No History,Self-Employed,2,15111,3003,1,4,Yes,Married,Personal,0
+68,93797,45522,64,Bad,Employed,4,32312,9267,1,6,Yes,Married,Business,0
+64,67307,3520,49,Good,Unemployed,3,24161,7195,3,3,No,Single,Personal,0
+40,18093,4081,14,Good,Unemployed,1,39287,6720,0,0,No,Single,Education,0
+33,92258,35196,42,Good,Self-Employed,1,1777,3088,1,5,Yes,Married,Personal,0
+48,37042,37735,41,Good,Employed,0,24014,1789,2,1,No,Married,Personal,1
+28,67930,40213,33,Bad,Employed,4,14772,3036,0,2,No,Single,Car,0
+33,59413,15566,47,Good,Self-Employed,0,46389,7377,2,3,No,Married,Education,0
+25,108623,15042,48,No History,Employed,1,44627,7598,0,5,No,Single,Personal,0
+21,112883,26498,47,Good,Employed,1,18161,4838,1,5,No,Single,Home,0
+57,48756,12329,71,Good,Self-Employed,4,42264,5872,4,6,No,Married,Education,0
+21,68268,32656,60,Good,Self-Employed,3,7490,3653,1,4,Yes,Married,Car,0
+42,54214,3159,53,Good,Employed,3,41661,4299,3,6,No,Married,Business,0
+20,96871,38900,27,Bad,Self-Employed,4,24502,9268,3,1,No,Married,Personal,0
+49,43602,20363,32,Bad,Employed,4,35757,973,0,0,No,Divorced,Home,0
+20,68331,48701,18,Good,Employed,0,41111,7083,3,9,Yes,Married,Car,0
+44,63901,44241,50,Good,Self-Employed,4,32737,5494,1,7,No,Single,Education,0
+46,114986,20033,15,Good,Employed,3,17709,9491,2,0,Yes,Single,Personal,1
+49,78416,11805,14,Bad,Employed,4,44682,3406,1,1,No,Single,Car,0
+67,47196,36851,59,Good,Unemployed,0,8998,5150,0,9,Yes,Divorced,Car,0
+68,20626,27832,32,Good,Employed,0,28906,9350,3,5,No,Single,Home,0
+36,22424,14944,39,Bad,Employed,0,35490,3129,2,0,No,Single,Business,0
+38,27857,20873,6,No History,Unemployed,0,4656,104,4,9,No,Single,Business,0
+22,34982,41372,37,Good,Self-Employed,2,36901,7433,2,2,Yes,Married,Business,0
+35,91961,24928,25,Good,Self-Employed,4,25735,7689,2,6,Yes,Single,Education,0
+45,16980,16379,40,Bad,Unemployed,1,29092,3567,1,7,Yes,Divorced,Car,0
+59,63290,37751,22,Bad,Employed,4,1242,4348,4,3,Yes,Single,Education,0
+39,41431,35546,23,Good,Self-Employed,2,41307,4390,0,2,No,Single,Car,0
+38,99976,25286,50,No History,Employed,0,1831,6811,0,0,Yes,Single,Home,1
+23,97711,6110,58,Bad,Self-Employed,2,28511,1181,2,8,No,Married,Home,0
+18,41385,13087,70,Good,Employed,3,7246,4644,2,9,Yes,Divorced,Education,0
+22,53158,24762,6,Good,Self-Employed,3,31467,5873,3,5,No,Single,Education,0
+58,38019,18081,63,Good,Employed,4,18302,4394,4,5,No,Single,Home,0
+29,33639,35947,31,Bad,Employed,4,3232,3534,2,8,Yes,Married,Personal,0
+43,100530,10596,25,Good,Self-Employed,1,36526,5844,3,0,No,Single,Business,1
+63,114911,39019,15,Bad,Self-Employed,1,38765,5939,4,5,Yes,Single,Business,0
+51,36563,43003,64,Bad,Self-Employed,3,10972,6475,0,4,Yes,Single,Home,0
+66,54341,19313,46,Good,Employed,0,48136,1774,3,5,No,Single,Business,0
+31,20776,48639,10,Bad,Employed,2,34592,8283,4,7,No,Single,Personal,0
+43,51444,2013,70,No History,Self-Employed,1,10683,446,3,4,No,Single,Personal,0
+62,83916,24705,22,Good,Self-Employed,1,23664,108,2,1,No,Single,Car,1
+44,23711,2828,27,Good,Self-Employed,0,36828,3239,1,1,No,Married,Education,0
+26,89318,8909,46,Good,Unemployed,0,33172,5931,0,9,No,Single,Business,0
+43,97970,39356,16,No History,Self-Employed,4,18105,4053,2,4,No,Married,Personal,0
+64,100553,14109,61,No History,Employed,2,21700,4537,2,2,No,Single,Education,0
+39,45707,3023,56,Good,Self-Employed,0,11017,6361,4,9,Yes,Married,Education,0
+64,54110,15537,26,Bad,Unemployed,1,36613,1245,3,2,Yes,Single,Car,0
+47,76788,27661,31,Good,Self-Employed,1,20594,2720,0,7,No,Married,Education,0
+60,97879,39659,24,Good,Self-Employed,3,11384,8469,2,6,No,Single,Education,0
+65,53827,34848,65,Good,Self-Employed,0,30348,7741,4,0,Yes,Divorced,Home,1
+34,20655,38804,52,Good,Employed,4,16448,5105,0,4,No,Single,Car,0
+43,59859,16379,31,Good,Employed,2,9491,2922,3,8,Yes,Single,Car,0
+53,68625,28766,45,Good,Employed,4,13112,2513,2,3,No,Divorced,Business,0
+18,67098,44590,10,Good,Unemployed,1,31021,9030,2,0,Yes,Married,Education,1
+25,30251,3563,26,No History,Self-Employed,4,44553,2801,2,7,No,Single,Business,0
+66,15526,37060,9,Good,Employed,1,968,6981,0,4,No,Divorced,Personal,0
+52,83760,30197,28,Good,Unemployed,1,368,8221,0,1,Yes,Single,Education,1
+69,62837,4586,20,Good,Employed,1,8424,6502,0,0,No,Single,Personal,1
+32,26536,17087,13,Bad,Employed,1,35010,6038,0,2,No,Divorced,Home,0
+64,43541,49868,46,Good,Self-Employed,1,35851,6229,4,8,Yes,Single,Education,0
+39,94083,24225,24,Good,Self-Employed,3,25496,9449,1,0,Yes,Divorced,Business,1
+31,66027,30750,51,No History,Employed,4,30936,364,4,3,Yes,Single,Business,0
+43,49531,7643,33,Good,Employed,3,13322,1800,2,7,No,Married,Education,0
+45,23712,28523,20,Good,Employed,3,1469,5958,4,7,No,Married,Business,0
+40,119101,37727,42,Bad,Employed,0,37493,9096,3,9,Yes,Divorced,Education,0
+31,80455,12005,6,Good,Employed,0,4259,7436,0,7,No,Married,Car,0
+41,89744,44543,29,Good,Employed,0,36390,4793,3,9,Yes,Single,Business,0
+19,20109,1161,32,Good,Employed,2,10292,8160,3,7,No,Married,Education,0
+62,64268,17029,45,Good,Employed,0,26841,179,2,3,Yes,Single,Education,1
+43,115737,15226,68,Good,Employed,4,28365,3873,0,7,No,Married,Business,0
+31,69615,29731,66,Good,Employed,3,17207,3960,3,8,No,Divorced,Car,0
+68,97503,44922,41,Good,Unemployed,4,36199,1186,2,6,No,Married,Business,0
+24,44759,45848,29,Good,Self-Employed,0,22912,773,0,1,No,Married,Education,0
+20,100708,4390,29,Bad,Employed,2,36919,4460,1,8,No,Single,Car,0
+64,75112,6997,9,Good,Employed,2,36981,352,2,7,Yes,Married,Personal,0
+40,117471,13693,39,Good,Employed,3,15235,6943,4,4,No,Single,Home,0
+63,41589,43092,62,No History,Employed,4,41757,5202,0,2,No,Married,Business,0
+60,45015,1541,54,Bad,Employed,1,33547,5344,3,6,No,Single,Education,0
+64,44009,22817,58,Good,Employed,4,48119,4507,3,1,No,Married,Car,0
+62,98309,38861,28,No History,Employed,0,43810,4830,4,2,No,Single,Car,0
+35,77046,14428,58,Good,Self-Employed,1,19276,117,4,8,No,Married,Personal,0
+55,41143,44934,67,Good,Employed,2,31923,481,3,3,Yes,Single,Business,0
